@@ -1,0 +1,1501 @@
+tanggal,kota,kanal,kategori_produk,produk,harga_satuan,jumlah,total,rating_pelanggan,metode_bayar
+2025-01-01,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,8,136000,4,QRIS
+2025-01-01,Bogor,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,Tunai
+2025-01-02,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,4,E-wallet
+2025-01-02,Kota Bandung,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,5,COD
+2025-01-02,Bekasi,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,Tunai
+2025-01-02,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Tunai
+2025-01-04,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,,Tunai
+2025-01-04,Garut,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,E-wallet
+2025-01-04,Bekasi,Offline,Keripik,Keripik Tempe,12000,4,48000,4,QRIS
+2025-01-04,Bekasi,Offline,Camilan Pedas,Seblak Kering,17000,4,68000,4,Tunai
+2025-01-04,Bekasi,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,Tunai
+2025-01-04,Bekasi,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,,QRIS
+2025-01-05,Depok,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,COD
+2025-01-05,Bekasi,Offline,Camilan Pedas,Seblak Kering,17000,3,51000,5,QRIS
+2025-01-05,Depok,Offline,Keripik,Keripik Tempe,12000,2,24000,4,Tunai
+2025-01-05,Cimahi,Offline,Keripik,Keripik Tempe,12000,1,12000,5,QRIS
+2025-01-05,Bandung,Offline,Minuman,Bandrek Sachet,25000,1,25000,4,Tunai
+2025-01-06,Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,4,52000,4,Tunai
+2025-01-07,Bogor,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,E-wallet
+2025-01-07,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,4,72000,5,Tunai
+2025-01-07,Depok,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,10,180000,4,Transfer
+2025-01-07,Tasikmalaya,Offline,Keripik,Keripik Tempe,12000,2,24000,5,Transfer
+2025-01-08,bandung,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,4,Transfer
+2025-01-08,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,Tunai
+2025-01-08,Tasikmalaya,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,3,E-wallet
+2025-01-08,Bekasi,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,4,Tunai
+2025-01-09,Depok,Offline,Minuman,Bandrek Sachet,25000,11,275000,5,Tunai
+2025-01-09,Cimahi,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,QRIS
+2025-01-09,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,Tunai
+2025-01-09,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,Tunai
+2025-01-10,Depok,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,Transfer
+2025-01-10,Depok,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,Tunai
+2025-01-10,Bekasi,Marketplace A,Keripik,Keripik Singkong Balado,15000,4,60000,5,COD
+2025-01-10,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,2,30000,5,Tunai
+2025-01-11,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,QRIS
+2025-01-11,Garut,Marketplace B,Keripik,Keripik Tempe,12000,4,48000,5,QRIS
+2025-01-11,Depok,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,3,QRIS
+2025-01-11,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,QRIS
+2025-01-11,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Tunai
+2025-01-12,Bogor,Marketplace A,Keripik,Keripik Singkong Balado,15000,2,30000,5,COD
+2025-01-12,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,3,E-wallet
+2025-01-13,Bandung,Marketplace A,Keripik,Keripik Tempe,12000,1,12000,4,QRIS
+2025-01-13,Bekasi,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,5,E-wallet
+2025-01-16,Bekasi,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,QRIS
+2025-01-16,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,4,COD
+2025-01-16,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,4,Tunai
+2025-01-17,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,4,QRIS
+2025-01-17,Bekasi,Offline,Keripik,Keripik Singkong Balado,15000,5,75000,5,Tunai
+2025-01-17,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,Tunai
+2025-01-18,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,5,75000,5,Tunai
+2025-01-18,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,Transfer
+2025-01-18,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,5,Tunai
+2025-01-18,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,Tunai
+2025-01-18,Bogor,Marketplace A,Camilan Pedas,Seblak Kering,17000,2,34000,5,Transfer
+2025-01-18,Tasikmalaya,Marketplace A,Minuman,Bandrek Sachet,25000,1,25000,5,QRIS
+2025-01-19,Garut,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Transfer
+2025-01-19,Bekasi,Marketplace A,Keripik,Keripik Tempe,12000,1,12000,3,E-wallet
+2025-01-20,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-01-20,Bekasi,Offline,Keripik,Keripik Pisang Cokelat,18000,9,162000,5,QRIS
+2025-01-20,Bekasi,Offline,Keripik,Keripik Pisang Cokelat,18000,5,90000,5,Tunai
+2025-01-21,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,Tunai
+2025-01-22,Garut,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,,QRIS
+2025-01-22,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Tunai
+2025-01-22,Garut,Marketplace A,Keripik,Keripik Tempe,12000,3,36000,,E-wallet
+2025-01-23,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,E-wallet
+2025-01-23,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Tunai
+2025-01-24,Garut,Offline,Minuman,Bandrek Sachet,25000,2,50000,4,QRIS
+2025-01-24,Bekasi,Offline,Keripik,Keripik Tempe,12000,3,36000,5,Tunai
+2025-01-25,Bogor,Offline,Keripik,Keripik Tempe,12000,3,36000,3,Tunai
+2025-01-25,Kota Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,5,QRIS
+2025-01-25,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-01-26,Depok,Offline,Kue Kering,Kastengel,70000,2,140000,5,QRIS
+2025-01-26,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Tunai
+2025-01-26,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,QRIS
+2025-01-26,Bekasi,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,5,COD
+2025-01-27,Bekasi,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,2,E-wallet
+2025-01-27,Tasikmalaya,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,Tunai
+2025-01-27,Garut,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,COD
+2025-01-27,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,3,QRIS
+2025-01-28,Bandung,Marketplace A,Camilan Pedas,Seblak Kering,17000,5,85000,3,COD
+2025-01-28,Bogor,Marketplace A,Keripik,Keripik Singkong Balado,15000,5,75000,5,Transfer
+2025-01-29,Bekasi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,2,COD
+2025-01-29,Bogor,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,4,72000,4,E-wallet
+2025-01-29,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,Tunai
+2025-01-29,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,7,140000,3,Tunai
+2025-01-29,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-01-29,Bogor,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,E-wallet
+2025-01-30,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,2,E-wallet
+2025-01-30,Tasikmalaya,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,QRIS
+2025-01-30,Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,QRIS
+2025-01-30,Bandung,Offline,Keripik,Keripik Tempe,12000,2,24000,5,Tunai
+2025-01-30,Cimahi,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,3,Tunai
+2025-01-30,Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,3,39000,4,Tunai
+2025-01-31,Tasikmalaya,Offline,Keripik,Keripik Singkong Balado,15000,5,75000,5,QRIS
+2025-01-31,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Tunai
+2025-02-01,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,3,54000,5,E-wallet
+2025-02-01,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,QRIS
+2025-02-01,Garut,Marketplace B,Keripik,Keripik Singkong Balado,15000,1,15000,4,Transfer
+2025-02-01,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,2,Tunai
+2025-02-01,Depok,Offline,Keripik,Keripik Singkong Balado,15000,2,30000,5,Tunai
+2025-02-01,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,Transfer
+2025-02-01,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Tunai
+2025-02-02,Cimahi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,COD
+2025-02-02,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,QRIS
+2025-02-03,Cimahi,Offline,Keripik,Keripik Tempe,12000,2,24000,5,QRIS
+2025-02-03,Depok,Marketplace B,Camilan Pedas,Seblak Kering,17000,3,51000,,E-wallet
+2025-02-03,Bekasi,Marketplace A,Kue Kering,Nastar,65000,3,195000,5,Transfer
+2025-02-03,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,QRIS
+2025-02-03,Bekasi,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,Tunai
+2025-02-03,Bekasi,Marketplace A,Keripik,Keripik Singkong Balado,15000,2,30000,4,COD
+2025-02-03,Garut,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,Tunai
+2025-02-04,Tasikmalaya,Offline,Keripik,Keripik Pisang Cokelat,18000,3,54000,4,Tunai
+2025-02-04,Tasikmalaya,Offline,Keripik,Keripik Tempe,12000,2,24000,4,QRIS
+2025-02-04,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,3,Tunai
+2025-02-04,Depok,Marketplace A,Keripik,Keripik Tempe,12000,2,24000,4,COD
+2025-02-04,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,Tunai
+2025-02-04,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,8,144000,5,QRIS
+2025-02-04,Bogor,Offline,Keripik,Keripik Tempe,12000,1,12000,5,QRIS
+2025-02-05,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,,QRIS
+2025-02-05,Cimahi,Offline,Keripik,Keripik Tempe,12000,1,12000,4,QRIS
+2025-02-05,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Tunai
+2025-02-06,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,Tunai
+2025-02-06,Bandung,Offline,Kue Kering,Nastar,65000,1,65000,4,Transfer
+2025-02-06,Garut,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,4,E-wallet
+2025-02-06,Cimahi,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,E-wallet
+2025-02-06,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,4,68000,5,QRIS
+2025-02-07,Depok,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,COD
+2025-02-07,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Tunai
+2025-02-08,Depok,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,COD
+2025-02-08,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,4,Tunai
+2025-02-08,bandung,Marketplace B,Kue Kering,Nastar,65000,2,130000,5,Transfer
+2025-02-08,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,Tunai
+2025-02-08,Bandung,Marketplace A,Kue Kering,Nastar,65000,2,130000,5,E-wallet
+2025-02-09,Bekasi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,COD
+2025-02-09,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,Tunai
+2025-02-09,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,QRIS
+2025-02-09,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,Tunai
+2025-02-09,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,4,QRIS
+2025-02-10,Kota Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,4,E-wallet
+2025-02-11,Bogor,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,5,Tunai
+2025-02-12,Bekasi,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,E-wallet
+2025-02-13,Bandung,Marketplace A,Minuman,Bandrek Sachet,25000,1,25000,5,Transfer
+2025-02-13,Kota Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-02-13,Depok,Offline,Camilan Pedas,Makaroni Pedas,13000,3,39000,4,QRIS
+2025-02-13,Bogor,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,E-wallet
+2025-02-13,Garut,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,4,QRIS
+2025-02-14,Depok,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,E-wallet
+2025-02-14,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,11,165000,5,COD
+2025-02-14,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,6,108000,4,E-wallet
+2025-02-15,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,4,Tunai
+2025-02-15,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,Tunai
+2025-02-15,Bandung,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,4,E-wallet
+2025-02-15,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Tunai
+2025-02-15,Bekasi,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,4,Transfer
+2025-02-15,Tasikmalaya,Offline,Keripik,Keripik Tempe,12000,3,36000,4,Tunai
+2025-02-15,Bekasi,Offline,Camilan Pedas,Makaroni Pedas,13000,7,91000,4,QRIS
+2025-02-16,Bogor,Offline,Keripik,Keripik Tempe,12000,4,48000,5,Tunai
+2025-02-16,Bogor,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,12,216000,5,E-wallet
+2025-02-16,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,Transfer
+2025-02-16,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,E-wallet
+2025-02-17,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,Tunai
+2025-02-17,Bogor,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,Transfer
+2025-02-18,Depok,Marketplace A,Kue Kering,Nastar,65000,1,65000,5,E-wallet
+2025-02-18,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,Tunai
+2025-02-18,Bandung,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,2,36000,4,Transfer
+2025-02-19,Depok,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,COD
+2025-02-19,Bekasi,Marketplace A,Keripik,Keripik Tempe,12000,2,24000,4,Transfer
+2025-02-19,Bekasi,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,4,E-wallet
+2025-02-20,Bandung,Offline,Minuman,Bandrek Sachet,25000,1,25000,4,Tunai
+2025-02-20,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,4,Transfer
+2025-02-20,Tasikmalaya,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,3,Transfer
+2025-02-20,Bekasi,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,Tunai
+2025-02-21,Cimahi,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,4,Transfer
+2025-02-21,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,Tunai
+2025-02-21,Bogor,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,3,Transfer
+2025-02-21,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,2,E-wallet
+2025-02-21,Bogor,Marketplace A,Minuman,Bandrek Sachet,25000,1,25000,5,E-wallet
+2025-02-22,Bandung,Offline,Keripik,Keripik Tempe,12000,1,12000,4,QRIS
+2025-02-22,Cimahi,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,,COD
+2025-02-22,Bekasi,Marketplace A,Minuman,Bandrek Sachet,25000,1,25000,4,Transfer
+2025-02-22,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Tunai
+2025-02-23,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,6,120000,3,Tunai
+2025-02-23,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,Tunai
+2025-02-23,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,5,75000,5,Tunai
+2025-02-24,Bogor,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,3,E-wallet
+2025-02-24,Bekasi,Marketplace A,Kue Kering,Nastar,65000,1,65000,5,E-wallet
+2025-02-24,Cimahi,Offline,Kue Kering,Nastar,65000,2,130000,5,Transfer
+2025-02-24,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,2,30000,4,Transfer
+2025-02-25,Bogor,Marketplace A,Keripik,Keripik Tempe,12000,7,84000,4,Transfer
+2025-02-25,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Tunai
+2025-02-26,Bekasi,Offline,Kue Kering,Kastengel,70000,2,140000,4,Tunai
+2025-02-27,Garut,Marketplace A,Camilan Pedas,Seblak Kering,17000,2,34000,4,COD
+2025-02-28,Cimahi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,COD
+2025-02-28,Depok,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,COD
+2025-02-28,Bekasi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,QRIS
+2025-03-01,Bekasi,Marketplace A,Kue Kering,Nastar,65000,1,65000,4,QRIS
+2025-03-01,Bekasi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,QRIS
+2025-03-01,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,QRIS
+2025-03-01,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,4,68000,4,QRIS
+2025-03-02,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,5,90000,3,QRIS
+2025-03-02,Garut,Offline,Keripik,Keripik Tempe,12000,1,12000,5,QRIS
+2025-03-02,Bekasi,Offline,Kue Kering,Nastar,65000,2,130000,4,QRIS
+2025-03-02,Tasikmalaya,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Tunai
+2025-03-02,Bogor,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,5,Tunai
+2025-03-02,Bandung,Marketplace B,Kue Kering,Kastengel,70000,2,140000,4,E-wallet
+2025-03-03,Garut,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-03-03,Depok,Offline,Kue Kering,Nastar,65000,2,130000,5,QRIS
+2025-03-04,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,Tunai
+2025-03-04,Bandung,Marketplace A,Kue Kering,Kastengel,70000,1,70000,4,QRIS
+2025-03-04,bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,Tunai
+2025-03-04,Cimahi,Offline,Kue Kering,Nastar,65000,2,130000,5,Tunai
+2025-03-04,Bekasi,Marketplace B,Keripik,Keripik Singkong Balado,15000,1,15000,4,E-wallet
+2025-03-04,Bandung,Marketplace A,Kue Kering,Kastengel,70000,3,210000,4,QRIS
+2025-03-05,Tasikmalaya,Offline,Keripik,Keripik Tempe,12000,4,48000,4,QRIS
+2025-03-05,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,3,45000,4,COD
+2025-03-05,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Transfer
+2025-03-05,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-03-05,Tasikmalaya,Marketplace B,Kue Kering,Nastar,65000,2,130000,4,Transfer
+2025-03-05,Bandung,Marketplace A,Kue Kering,Nastar,65000,1,65000,4,E-wallet
+2025-03-05,Tasikmalaya,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,Transfer
+2025-03-05,Bogor,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,QRIS
+2025-03-05,Tasikmalaya,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,Tunai
+2025-03-06,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,4,QRIS
+2025-03-06,Bandung,Offline,Kue Kering,Nastar,65000,3,195000,5,Transfer
+2025-03-06,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,Tunai
+2025-03-06,Bandung,Offline,Kue Kering,Nastar,65000,2,130000,3,Transfer
+2025-03-07,Cimahi,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,QRIS
+2025-03-07,Bogor,Offline,Kue Kering,Kastengel,70000,2,140000,5,Transfer
+2025-03-07,Bekasi,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,Tunai
+2025-03-07,Bandung,Offline,Kue Kering,Kastengel,70000,2,140000,4,Tunai
+2025-03-07,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,4,60000,5,Transfer
+2025-03-07,Bekasi,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,2,36000,4,COD
+2025-03-08,Tasikmalaya,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,4,72000,5,E-wallet
+2025-03-08,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,4,E-wallet
+2025-03-08,Garut,Offline,Kue Kering,Nastar,65000,3,195000,4,QRIS
+2025-03-08,Bandung,Offline,Keripik,Keripik Tempe,12000,1,12000,5,Tunai
+2025-03-08,Garut,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,4,E-wallet
+2025-03-08,Bandung,Marketplace B,Kue Kering,Nastar,65000,3,195000,4,COD
+2025-03-08,Bogor,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,E-wallet
+2025-03-08,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,QRIS
+2025-03-09,Bogor,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,E-wallet
+2025-03-09,Bogor,Offline,Minuman,Bandrek Sachet,25000,2,50000,4,Tunai
+2025-03-09,Depok,Marketplace A,Kue Kering,Kastengel,70000,1,70000,3,COD
+2025-03-09,Bekasi,Offline,Kue Kering,Nastar,65000,3,195000,5,Tunai
+2025-03-09,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,Tunai
+2025-03-10,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Tunai
+2025-03-10,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,4,60000,5,Transfer
+2025-03-10,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,Transfer
+2025-03-10,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,12,240000,3,QRIS
+2025-03-10,Cimahi,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,QRIS
+2025-03-10,BANDUNG,Offline,Kue Kering,Nastar,65000,3,195000,5,QRIS
+2025-03-10,Bekasi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,E-wallet
+2025-03-10,Cimahi,Marketplace A,Kue Kering,Kastengel,70000,2,140000,5,Transfer
+2025-03-10,Tasikmalaya,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,QRIS
+2025-03-11,Bogor,Offline,Kue Kering,Nastar,65000,1,65000,4,QRIS
+2025-03-11,Bekasi,Marketplace B,Kue Kering,Kastengel,70000,1,70000,5,Transfer
+2025-03-11,Depok,Marketplace A,Kue Kering,Nastar,65000,2,130000,5,E-wallet
+2025-03-11,Bandung,Marketplace A,Kue Kering,Nastar,65000,2,130000,4,Transfer
+2025-03-12,Bekasi,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,8,144000,4,E-wallet
+2025-03-12,Depok,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,3,Tunai
+2025-03-12,Bogor,Offline,Kue Kering,Nastar,65000,3,195000,5,Tunai
+2025-03-12,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,QRIS
+2025-03-13,Cimahi,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,1,13000,3,E-wallet
+2025-03-13,Cimahi,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,Tunai
+2025-03-13,Tasikmalaya,Offline,Kue Kering,Nastar,65000,1,65000,5,Tunai
+2025-03-13,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,Tunai
+2025-03-14,Bekasi,Offline,Keripik,Keripik Pisang Cokelat,18000,5,90000,4,Tunai
+2025-03-14,Cimahi,Marketplace B,Keripik,Keripik Tempe,12000,1,12000,,COD
+2025-03-14,Bekasi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Transfer
+2025-03-15,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,E-wallet
+2025-03-15,Bandung,Offline,Kue Kering,Nastar,65000,2,130000,5,Tunai
+2025-03-15,Depok,Offline,Kue Kering,Nastar,65000,2,130000,4,QRIS
+2025-03-15,Bekasi,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,4,QRIS
+2025-03-15,Depok,Offline,Camilan Pedas,Seblak Kering,17000,2,34000,4,QRIS
+2025-03-16,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,QRIS
+2025-03-16,Tasikmalaya,Marketplace A,Camilan Pedas,Seblak Kering,17000,4,68000,4,E-wallet
+2025-03-16,Bekasi,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,4,72000,4,E-wallet
+2025-03-17,Bekasi,Offline,Camilan Pedas,Makaroni Pedas,13000,3,39000,4,Tunai
+2025-03-17,Tasikmalaya,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,6,108000,4,E-wallet
+2025-03-18,Bandung,Offline,Keripik,Keripik Tempe,12000,1,12000,4,Tunai
+2025-03-18,Bogor,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,2,36000,3,E-wallet
+2025-03-18,Tasikmalaya,Offline,Kue Kering,Nastar,65000,2,130000,4,QRIS
+2025-03-18,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,Transfer
+2025-03-18,Tasikmalaya,Offline,Kue Kering,Nastar,65000,3,195000,4,Tunai
+2025-03-19,Tasikmalaya,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,E-wallet
+2025-03-19,Garut,Offline,Keripik,Keripik Singkong Balado,15000,2,30000,4,Tunai
+2025-03-19,Tasikmalaya,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,E-wallet
+2025-03-19,Bandung,Marketplace B,Keripik,Keripik Tempe,12000,1,12000,4,COD
+2025-03-20,Bekasi,Offline,Minuman,Bandrek Sachet,25000,2,50000,3,QRIS
+2025-03-20,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,Tunai
+2025-03-20,Bandung,Marketplace A,Minuman,Bandrek Sachet,25000,1,25000,4,QRIS
+2025-03-21,Bekasi,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,3,QRIS
+2025-03-21,Depok,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,4,E-wallet
+2025-03-21,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,4,Tunai
+2025-03-21,Bandung,Marketplace B,Kue Kering,Nastar,65000,1,65000,5,COD
+2025-03-21,Bandung,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,5,COD
+2025-03-21,Tasikmalaya,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Tunai
+2025-03-21,Depok,Offline,Keripik,Keripik Tempe,12000,1,12000,4,Transfer
+2025-03-22,Bekasi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,Transfer
+2025-03-22,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,2,34000,4,QRIS
+2025-03-22,Cimahi,Marketplace A,Kue Kering,Kastengel,70000,1,70000,4,COD
+2025-03-22,Garut,Offline,Kue Kering,Nastar,65000,2,130000,5,Tunai
+2025-03-22,Bekasi,Offline,Camilan Pedas,Makaroni Pedas,13000,4,52000,4,QRIS
+2025-03-22,Bekasi,Offline,Minuman,Bandrek Sachet,25000,10,250000,4,Tunai
+2025-03-23,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Tunai
+2025-03-23,Tasikmalaya,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,5,90000,5,COD
+2025-03-23,Garut,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,2,26000,3,QRIS
+2025-03-23,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,2,30000,5,QRIS
+2025-03-23,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,E-wallet
+2025-03-23,Tasikmalaya,Offline,Kue Kering,Nastar,65000,2,130000,4,QRIS
+2025-03-23,Depok,Marketplace B,Minuman,Bandrek Sachet,25000,3,75000,4,Transfer
+2025-03-23,Tasikmalaya,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,4,COD
+2025-03-23,Depok,Offline,Keripik,Keripik Tempe,12000,2,24000,4,Tunai
+2025-03-24,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Transfer
+2025-03-24,Bandung,Marketplace B,Keripik,Keripik Tempe,12000,8,96000,5,QRIS
+2025-03-24,Garut,Marketplace B,Camilan Pedas,Seblak Kering,17000,7,119000,4,Transfer
+2025-03-24,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,7,140000,3,Tunai
+2025-03-24,Depok,Offline,Camilan Pedas,Makaroni Pedas,13000,3,39000,5,Tunai
+2025-03-24,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,4,52000,3,E-wallet
+2025-03-24,Cimahi,Offline,Minuman,Bandrek Sachet,25000,4,100000,3,Tunai
+2025-03-25,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,Tunai
+2025-03-25,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,4,60000,5,Tunai
+2025-03-25,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,Tunai
+2025-03-25,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,5,QRIS
+2025-03-25,Garut,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,QRIS
+2025-03-25,Tasikmalaya,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,COD
+2025-03-25,Bandung,Marketplace B,Keripik,Keripik Tempe,12000,4,48000,5,QRIS
+2025-03-25,Garut,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,Tunai
+2025-03-25,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,Transfer
+2025-03-25,Cimahi,Marketplace A,Kue Kering,Kastengel,70000,3,210000,4,Transfer
+2025-03-26,Garut,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,Transfer
+2025-03-26,Cimahi,Marketplace B,Minuman,Bandrek Sachet,25000,2,50000,5,E-wallet
+2025-03-26,Tasikmalaya,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,6,78000,5,COD
+2025-03-26,Garut,Offline,Kue Kering,Nastar,65000,3,195000,5,QRIS
+2025-03-27,Cimahi,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,Tunai
+2025-03-27,Garut,Offline,Kue Kering,Kastengel,70000,2,140000,5,Tunai
+2025-03-27,Depok,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,Tunai
+2025-03-27,bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,QRIS
+2025-03-27,Bandung,Marketplace B,Keripik,Keripik Tempe,12000,2,24000,4,COD
+2025-03-27,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,Transfer
+2025-03-28,Tasikmalaya,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,5,E-wallet
+2025-03-28,Tasikmalaya,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,3,54000,4,COD
+2025-03-29,Bogor,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,3,QRIS
+2025-03-30,Bandung,Marketplace B,Kue Kering,Kastengel,70000,2,140000,5,Transfer
+2025-03-30,Bogor,Offline,Keripik,Keripik Singkong Balado,15000,6,90000,4,QRIS
+2025-03-30,BANDUNG,Offline,Camilan Pedas,Seblak Kering,17000,2,34000,5,QRIS
+2025-03-30,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,,Tunai
+2025-03-30,Bekasi,Marketplace A,Keripik,Keripik Tempe,12000,2,24000,3,E-wallet
+2025-03-30,Bogor,Offline,Kue Kering,Nastar,65000,3,195000,5,Transfer
+2025-03-30,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,5,65000,5,QRIS
+2025-03-31,Depok,Offline,Kue Kering,Nastar,65000,1,65000,,Tunai
+2025-03-31,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,QRIS
+2025-03-31,Cimahi,Offline,Kue Kering,Nastar,65000,2,130000,5,Tunai
+2025-03-31,Depok,Marketplace B,Keripik,Keripik Tempe,12000,7,84000,5,Transfer
+2025-03-31,Bogor,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,12,156000,2,Transfer
+2025-04-01,Garut,Marketplace A,Keripik,Keripik Tempe,12000,3,36000,5,E-wallet
+2025-04-01,Bogor,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,3,QRIS
+2025-04-01,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Tunai
+2025-04-01,Garut,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,3,39000,4,COD
+2025-04-01,Bekasi,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,Tunai
+2025-04-01,Cimahi,Offline,Kue Kering,Nastar,65000,3,195000,4,QRIS
+2025-04-01,Garut,Offline,Minuman,Bandrek Sachet,25000,1,25000,4,Tunai
+2025-04-01,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,5,E-wallet
+2025-04-01,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,Tunai
+2025-04-02,Garut,Offline,Minuman,Bandrek Sachet,25000,1,25000,4,Tunai
+2025-04-02,Bogor,Offline,Keripik,Keripik Pisang Cokelat,18000,7,126000,5,QRIS
+2025-04-02,Bogor,Marketplace A,Keripik,Keripik Tempe,12000,2,24000,5,COD
+2025-04-02,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-04-03,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,2,36000,4,QRIS
+2025-04-03,Depok,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,3,39000,5,E-wallet
+2025-04-03,Bandung,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,5,Transfer
+2025-04-04,Bandung,Offline,Keripik,Keripik Tempe,12000,1,12000,5,Tunai
+2025-04-04,Bandung,Offline,Keripik,Keripik Tempe,12000,1,12000,5,QRIS
+2025-04-04,Garut,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,QRIS
+2025-04-04,Bandung,Offline,Minuman,Bandrek Sachet,25000,11,275000,4,QRIS
+2025-04-05,Garut,Marketplace B,Keripik,Keripik Singkong Balado,15000,4,60000,,COD
+2025-04-05,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,3,51000,4,Tunai
+2025-04-06,Garut,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,7,140000,4,COD
+2025-04-06,Bekasi,Marketplace A,Keripik,Keripik Tempe,12000,1,12000,5,E-wallet
+2025-04-07,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,5,75000,4,E-wallet
+2025-04-07,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,,Tunai
+2025-04-08,Tasikmalaya,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,,COD
+2025-04-08,Bekasi,Offline,Keripik,Keripik Singkong Balado,15000,6,90000,4,Transfer
+2025-04-08,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,7,140000,3,COD
+2025-04-08,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,Transfer
+2025-04-09,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,6,108000,5,QRIS
+2025-04-09,Cimahi,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,5,E-wallet
+2025-04-09,Depok,Offline,Keripik,Keripik Tempe,12000,2,24000,3,Tunai
+2025-04-09,Garut,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,QRIS
+2025-04-09,Garut,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Transfer
+2025-04-09,Garut,Offline,Camilan Pedas,Seblak Kering,17000,2,34000,4,QRIS
+2025-04-10,Bandung,Offline,Keripik,Keripik Tempe,12000,1,12000,3,QRIS
+2025-04-10,Garut,Marketplace B,Keripik,Keripik Singkong Balado,15000,2,30000,5,QRIS
+2025-04-10,Bogor,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,3,COD
+2025-04-10,Depok,Offline,Camilan Pedas,Makaroni Pedas,13000,4,52000,5,Tunai
+2025-04-10,BANDUNG,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,2,E-wallet
+2025-04-10,Bogor,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,12,240000,3,Transfer
+2025-04-10,Bogor,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,QRIS
+2025-04-11,Tasikmalaya,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,QRIS
+2025-04-11,Bekasi,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,QRIS
+2025-04-11,Tasikmalaya,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,,QRIS
+2025-04-11,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,2,Tunai
+2025-04-11,Bogor,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,5,QRIS
+2025-04-12,Garut,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,Tunai
+2025-04-12,Tasikmalaya,Offline,Keripik,Keripik Singkong Balado,15000,7,105000,,QRIS
+2025-04-12,Bogor,Offline,Kue Kering,Nastar,65000,1,65000,4,Tunai
+2025-04-13,Cimahi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,5,E-wallet
+2025-04-13,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Tunai
+2025-04-13,Bogor,Marketplace A,Keripik,Keripik Singkong Balado,15000,2,30000,4,COD
+2025-04-13,Cimahi,Offline,Camilan Pedas,Seblak Kering,17000,3,51000,5,Tunai
+2025-04-14,Cimahi,Marketplace A,Keripik,Keripik Singkong Balado,15000,2,30000,5,QRIS
+2025-04-14,Depok,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,3,Tunai
+2025-04-14,Garut,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,Tunai
+2025-04-15,Depok,Offline,Camilan Pedas,Seblak Kering,17000,2,34000,3,QRIS
+2025-04-15,Bandung,Offline,Keripik,Keripik Tempe,12000,11,132000,5,Tunai
+2025-04-15,Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,3,Tunai
+2025-04-16,Bekasi,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,COD
+2025-04-16,Depok,Marketplace A,Keripik,Keripik Singkong Balado,15000,2,30000,4,QRIS
+2025-04-16,Depok,Marketplace B,Keripik,Keripik Singkong Balado,15000,1,15000,5,E-wallet
+2025-04-16,Cimahi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,6,120000,3,Transfer
+2025-04-16,Bogor,Offline,Kue Kering,Kastengel,70000,3,210000,4,Tunai
+2025-04-17,Bogor,Offline,Keripik,Keripik Pisang Cokelat,18000,6,108000,5,Tunai
+2025-04-17,Bekasi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,COD
+2025-04-17,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,2,34000,3,Tunai
+2025-04-17,Bogor,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,4,Transfer
+2025-04-17,Garut,Marketplace B,Keripik,Keripik Tempe,12000,2,24000,4,E-wallet
+2025-04-18,Cimahi,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,5,E-wallet
+2025-04-18,Cimahi,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,Tunai
+2025-04-19,Tasikmalaya,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,Transfer
+2025-04-19,Bekasi,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,3,54000,4,Transfer
+2025-04-19,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Tunai
+2025-04-19,Tasikmalaya,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,3,39000,5,Transfer
+2025-04-19,Depok,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,E-wallet
+2025-04-20,Depok,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,Transfer
+2025-04-20,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,E-wallet
+2025-04-20,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,Tunai
+2025-04-20,Bandung,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,E-wallet
+2025-04-21,Depok,Marketplace A,Camilan Pedas,Seblak Kering,17000,2,34000,3,COD
+2025-04-21,Bekasi,Marketplace B,Keripik,Keripik Singkong Balado,15000,1,15000,4,COD
+2025-04-21,Bandung,Offline,Keripik,Keripik Tempe,12000,3,36000,4,QRIS
+2025-04-21,Bogor,Offline,Keripik,Keripik Singkong Balado,15000,2,30000,4,Tunai
+2025-04-21,Bandung,Marketplace B,Camilan Pedas,Seblak Kering,17000,4,68000,4,COD
+2025-04-22,Bandung,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,3,COD
+2025-04-22,Tasikmalaya,Offline,Keripik,Keripik Pisang Cokelat,18000,3,54000,5,QRIS
+2025-04-22,Tasikmalaya,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,4,72000,4,QRIS
+2025-04-24,Depok,Offline,Keripik,Keripik Tempe,12000,5,60000,,Tunai
+2025-04-24,Tasikmalaya,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,11,220000,4,QRIS
+2025-04-25,Bogor,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,QRIS
+2025-04-25,Bogor,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,5,E-wallet
+2025-04-25,Depok,Offline,Keripik,Keripik Singkong Balado,15000,2,30000,4,QRIS
+2025-04-25,Bekasi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,E-wallet
+2025-04-26,Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,QRIS
+2025-04-26,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,5,Transfer
+2025-04-26,Cimahi,Offline,Camilan Pedas,Seblak Kering,17000,3,51000,,QRIS
+2025-04-27,Bogor,Offline,Kue Kering,Kastengel,70000,3,210000,5,Tunai
+2025-04-27,Bekasi,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,5,E-wallet
+2025-04-28,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,4,60000,5,E-wallet
+2025-04-28,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,4,72000,4,Tunai
+2025-04-28,Bandung,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,4,COD
+2025-04-28,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,QRIS
+2025-04-28,Cimahi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,4,Transfer
+2025-04-28,Bekasi,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,4,E-wallet
+2025-04-28,Garut,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,Transfer
+2025-04-28,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,COD
+2025-04-29,Bogor,Offline,Keripik,Keripik Tempe,12000,1,12000,3,QRIS
+2025-04-29,Garut,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,Transfer
+2025-04-30,Tasikmalaya,Marketplace A,Keripik,Keripik Singkong Balado,15000,3,45000,3,QRIS
+2025-04-30,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,E-wallet
+2025-04-30,Bogor,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,3,Transfer
+2025-04-30,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,3,45000,3,QRIS
+2025-05-01,Cimahi,Marketplace A,Camilan Pedas,Seblak Kering,17000,5,85000,5,E-wallet
+2025-05-01,Cimahi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,5,Transfer
+2025-05-01,Garut,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,5,E-wallet
+2025-05-01,Bekasi,Marketplace A,Camilan Pedas,Seblak Kering,17000,7,119000,5,COD
+2025-05-02,Bogor,Marketplace B,Keripik,Keripik Tempe,12000,2,24000,3,COD
+2025-05-02,Cimahi,Offline,Keripik,Keripik Pisang Cokelat,18000,5,90000,3,QRIS
+2025-05-02,Cimahi,Marketplace B,Keripik,Keripik Singkong Balado,15000,1,15000,5,E-wallet
+2025-05-03,bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,Tunai
+2025-05-03,Tasikmalaya,Marketplace B,Minuman,Bandrek Sachet,25000,3,75000,4,Transfer
+2025-05-03,Bandung,Marketplace A,Keripik,Keripik Tempe,12000,2,24000,4,E-wallet
+2025-05-04,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,Tunai
+2025-05-05,Depok,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,COD
+2025-05-05,Bogor,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,4,E-wallet
+2025-05-05,Bogor,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,3,39000,3,COD
+2025-05-05,Garut,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,5,COD
+2025-05-05,Tasikmalaya,Offline,Camilan Pedas,Makaroni Pedas,13000,3,39000,5,QRIS
+2025-05-06,Garut,Offline,Keripik,Keripik Pisang Cokelat,18000,4,72000,5,Tunai
+2025-05-06,bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,Tunai
+2025-05-06,Cimahi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,3,Transfer
+2025-05-06,Bekasi,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,2,36000,4,Transfer
+2025-05-06,Bogor,Offline,Kue Kering,Nastar,65000,3,195000,5,Tunai
+2025-05-06,Kota Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,4,Transfer
+2025-05-07,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,QRIS
+2025-05-07,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,8,160000,2,QRIS
+2025-05-08,Bekasi,Marketplace B,Keripik,Keripik Singkong Balado,15000,2,30000,3,COD
+2025-05-08,Garut,Offline,Camilan Pedas,Seblak Kering,17000,5,85000,4,Tunai
+2025-05-08,Garut,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,E-wallet
+2025-05-09,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,3,54000,5,E-wallet
+2025-05-09,Bandung,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,4,QRIS
+2025-05-09,Bogor,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,6,78000,5,E-wallet
+2025-05-09,Garut,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Transfer
+2025-05-11,Garut,Offline,Keripik,Keripik Tempe,12000,1,12000,4,QRIS
+2025-05-11,Bekasi,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Transfer
+2025-05-11,Bekasi,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,4,Transfer
+2025-05-12,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,Tunai
+2025-05-12,Garut,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,2,Tunai
+2025-05-12,BANDUNG,Offline,Keripik,Keripik Tempe,12000,1,12000,5,QRIS
+2025-05-12,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-05-13,Bekasi,Offline,Keripik,Keripik Tempe,12000,1,12000,5,QRIS
+2025-05-14,bandung,Offline,Kue Kering,Nastar,65000,2,130000,5,QRIS
+2025-05-14,Bandung,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,E-wallet
+2025-05-14,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,3,Tunai
+2025-05-14,Bogor,Offline,Camilan Pedas,Makaroni Pedas,13000,3,39000,4,QRIS
+2025-05-15,Cimahi,Offline,Keripik,Keripik Tempe,12000,1,12000,5,QRIS
+2025-05-16,Garut,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,Tunai
+2025-05-16,Bogor,Offline,Camilan Pedas,Seblak Kering,17000,7,119000,5,QRIS
+2025-05-17,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,3,54000,4,Tunai
+2025-05-18,Tasikmalaya,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,3,54000,4,QRIS
+2025-05-18,Depok,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,E-wallet
+2025-05-18,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,3,Tunai
+2025-05-19,Tasikmalaya,Marketplace A,Keripik,Keripik Singkong Balado,15000,3,45000,4,COD
+2025-05-19,Bekasi,Marketplace B,Minuman,Bandrek Sachet,25000,4,100000,4,E-wallet
+2025-05-19,Bandung,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,5,QRIS
+2025-05-19,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,3,39000,4,E-wallet
+2025-05-19,Bogor,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,5,QRIS
+2025-05-19,Bekasi,Offline,Keripik,Keripik Singkong Balado,15000,5,75000,5,Tunai
+2025-05-19,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,2,30000,4,E-wallet
+2025-05-19,Cimahi,Offline,Camilan Pedas,Seblak Kering,17000,2,34000,4,QRIS
+2025-05-20,Cimahi,Marketplace A,Kue Kering,Kastengel,70000,3,210000,5,QRIS
+2025-05-20,Tasikmalaya,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,Tunai
+2025-05-20,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,Tunai
+2025-05-20,Depok,Offline,Keripik,Keripik Tempe,12000,3,36000,4,QRIS
+2025-05-20,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,Tunai
+2025-05-20,Tasikmalaya,Offline,Kue Kering,Nastar,65000,2,130000,5,Tunai
+2025-05-20,Cimahi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,E-wallet
+2025-05-21,Bandung,Marketplace A,Minuman,Bandrek Sachet,25000,1,25000,4,E-wallet
+2025-05-21,Depok,Offline,Camilan Pedas,Seblak Kering,17000,2,34000,4,QRIS
+2025-05-22,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,E-wallet
+2025-05-22,Tasikmalaya,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Transfer
+2025-05-22,Bekasi,Offline,Camilan Pedas,Makaroni Pedas,13000,5,65000,4,QRIS
+2025-05-22,Bekasi,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,6,108000,5,Transfer
+2025-05-22,Tasikmalaya,Marketplace A,Kue Kering,Nastar,65000,2,130000,5,Transfer
+2025-05-23,Tasikmalaya,Marketplace B,Camilan Pedas,Seblak Kering,17000,4,68000,4,E-wallet
+2025-05-23,Cimahi,Offline,Camilan Pedas,Seblak Kering,17000,4,68000,4,Tunai
+2025-05-23,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,Tunai
+2025-05-23,bandung,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,5,COD
+2025-05-24,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,5,75000,5,E-wallet
+2025-05-24,Bandung,Marketplace A,Kue Kering,Nastar,65000,1,65000,5,E-wallet
+2025-05-24,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,QRIS
+2025-05-26,Bogor,Offline,Camilan Pedas,Seblak Kering,17000,3,51000,4,QRIS
+2025-05-26,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,5,Tunai
+2025-05-26,Bekasi,Marketplace A,Camilan Pedas,Seblak Kering,17000,5,85000,4,QRIS
+2025-05-27,Bogor,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,E-wallet
+2025-05-27,Cimahi,Offline,Kue Kering,Kastengel,70000,3,210000,5,Tunai
+2025-05-27,Bekasi,Marketplace A,Kue Kering,Kastengel,70000,2,140000,4,Transfer
+2025-05-27,Bekasi,Offline,Keripik,Keripik Tempe,12000,1,12000,5,Transfer
+2025-05-28,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,E-wallet
+2025-05-28,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Tunai
+2025-05-28,Cimahi,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,E-wallet
+2025-05-28,Garut,Marketplace A,Minuman,Bandrek Sachet,25000,1,25000,4,QRIS
+2025-05-28,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,QRIS
+2025-05-28,Bekasi,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,4,QRIS
+2025-05-29,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,E-wallet
+2025-05-29,Depok,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,E-wallet
+2025-05-29,Bandung,Offline,Minuman,Bandrek Sachet,25000,2,50000,5,Tunai
+2025-05-29,Depok,Marketplace A,Camilan Pedas,Seblak Kering,17000,4,68000,5,QRIS
+2025-05-29,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,12,204000,4,QRIS
+2025-05-30,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,2,QRIS
+2025-05-30,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Tunai
+2025-05-30,Tasikmalaya,Marketplace B,Kue Kering,Nastar,65000,3,195000,5,E-wallet
+2025-05-30,Bogor,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,4,QRIS
+2025-05-30,Depok,Offline,Camilan Pedas,Seblak Kering,17000,11,187000,4,Tunai
+2025-05-31,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,QRIS
+2025-05-31,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,11,187000,4,QRIS
+2025-05-31,Bandung,Offline,Keripik,Keripik Tempe,12000,1,12000,3,QRIS
+2025-06-01,Bekasi,Offline,Minuman,Bandrek Sachet,25000,2,50000,4,QRIS
+2025-06-01,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,E-wallet
+2025-06-01,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,3,54000,4,QRIS
+2025-06-01,Tasikmalaya,Marketplace A,Kue Kering,Nastar,65000,3,195000,4,COD
+2025-06-01,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,4,Transfer
+2025-06-01,Cimahi,Marketplace B,Camilan Pedas,Seblak Kering,17000,3,51000,5,E-wallet
+2025-06-02,Bekasi,Offline,Keripik,Keripik Singkong Balado,15000,2,30000,4,QRIS
+2025-06-02,Bandung,Marketplace B,Camilan Pedas,Seblak Kering,17000,6,102000,4,Transfer
+2025-06-02,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,5,Tunai
+2025-06-03,Bogor,Offline,Keripik,Keripik Pisang Cokelat,18000,4,72000,5,QRIS
+2025-06-03,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,2,30000,5,Tunai
+2025-06-03,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,6,120000,2,Tunai
+2025-06-03,Garut,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,COD
+2025-06-03,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,Tunai
+2025-06-03,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,4,72000,5,E-wallet
+2025-06-04,Tasikmalaya,Offline,Keripik,Keripik Pisang Cokelat,18000,6,108000,,Tunai
+2025-06-04,Tasikmalaya,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,QRIS
+2025-06-04,Bekasi,Marketplace B,Camilan Pedas,Seblak Kering,17000,5,85000,4,QRIS
+2025-06-04,Depok,Marketplace A,Kue Kering,Kastengel,70000,2,140000,4,Transfer
+2025-06-04,Cimahi,Marketplace B,Kue Kering,Kastengel,70000,2,140000,5,QRIS
+2025-06-04,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,3,39000,3,Transfer
+2025-06-04,Tasikmalaya,Marketplace A,Camilan Pedas,Seblak Kering,17000,2,34000,4,Transfer
+2025-06-04,Bandung,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,E-wallet
+2025-06-04,Bandung,Marketplace A,Keripik,Keripik Tempe,12000,3,36000,5,COD
+2025-06-04,Bekasi,Marketplace B,Keripik,Keripik Singkong Balado,15000,1,15000,4,QRIS
+2025-06-05,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,9,135000,4,QRIS
+2025-06-05,Depok,Marketplace A,Keripik,Keripik Tempe,12000,2,24000,4,E-wallet
+2025-06-05,Bekasi,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,Transfer
+2025-06-06,Garut,Offline,Minuman,Bandrek Sachet,25000,5,125000,5,Tunai
+2025-06-06,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,4,Tunai
+2025-06-07,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,4,Tunai
+2025-06-07,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,4,60000,4,Tunai
+2025-06-07,Bekasi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,8,104000,3,COD
+2025-06-07,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,Tunai
+2025-06-07,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,2,30000,4,Transfer
+2025-06-08,Bekasi,Marketplace A,Minuman,Bandrek Sachet,25000,5,125000,5,Transfer
+2025-06-08,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Transfer
+2025-06-08,Cimahi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,3,39000,5,E-wallet
+2025-06-08,Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,3,Tunai
+2025-06-09,Depok,Marketplace A,Keripik,Keripik Tempe,12000,1,12000,4,QRIS
+2025-06-09,Tasikmalaya,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,Tunai
+2025-06-09,Bekasi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,E-wallet
+2025-06-09,Depok,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,QRIS
+2025-06-09,Garut,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,4,QRIS
+2025-06-10,Bogor,Marketplace B,Kue Kering,Nastar,65000,3,195000,5,Transfer
+2025-06-10,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Tunai
+2025-06-10,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,1,Tunai
+2025-06-10,Cimahi,Marketplace A,Keripik,Keripik Tempe,12000,2,24000,4,E-wallet
+2025-06-11,Bekasi,Marketplace B,Keripik,Keripik Tempe,12000,1,12000,4,E-wallet
+2025-06-11,Bandung,Marketplace A,Kue Kering,Kastengel,70000,2,140000,4,Transfer
+2025-06-11,Depok,Offline,Camilan Pedas,Makaroni Pedas,13000,3,39000,3,Transfer
+2025-06-12,Tasikmalaya,Marketplace A,Minuman,Bandrek Sachet,25000,6,150000,4,E-wallet
+2025-06-12,Bogor,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,COD
+2025-06-13,Tasikmalaya,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,5,E-wallet
+2025-06-13,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,4,Tunai
+2025-06-13,Bandung,Offline,Keripik,Keripik Tempe,12000,3,36000,4,Tunai
+2025-06-13,Cimahi,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,,E-wallet
+2025-06-13,Bekasi,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,4,E-wallet
+2025-06-14,Tasikmalaya,Offline,Keripik,Keripik Singkong Balado,15000,2,30000,4,QRIS
+2025-06-15,Bogor,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,Tunai
+2025-06-15,Bogor,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,6,120000,3,Transfer
+2025-06-15,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,,QRIS
+2025-06-16,Cimahi,Marketplace A,Keripik,Keripik Singkong Balado,15000,4,60000,5,COD
+2025-06-16,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,Tunai
+2025-06-16,Bogor,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,E-wallet
+2025-06-16,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,1,15000,5,COD
+2025-06-17,Cimahi,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,Tunai
+2025-06-17,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,Tunai
+2025-06-18,Bekasi,Offline,Camilan Pedas,Makaroni Pedas,13000,7,91000,5,QRIS
+2025-06-18,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,4,Tunai
+2025-06-18,Bekasi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,3,Transfer
+2025-06-18,Bogor,Offline,Camilan Pedas,Makaroni Pedas,13000,3,39000,5,Tunai
+2025-06-18,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,COD
+2025-06-18,Bandung,Offline,Minuman,Bandrek Sachet,25000,1,25000,5,QRIS
+2025-06-19,Bekasi,Offline,Camilan Pedas,Seblak Kering,17000,3,51000,4,Tunai
+2025-06-19,Bekasi,Offline,Keripik,Keripik Tempe,12000,5,60000,4,Tunai
+2025-06-19,Garut,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,4,Transfer
+2025-06-20,Tasikmalaya,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,3,54000,5,E-wallet
+2025-06-20,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,Transfer
+2025-06-20,Bogor,Marketplace B,Minuman,Bandrek Sachet,25000,1,25000,4,COD
+2025-06-20,Bekasi,Marketplace B,Camilan Pedas,Seblak Kering,17000,10,170000,4,E-wallet
+2025-06-21,Bogor,Offline,Camilan Pedas,Seblak Kering,17000,3,51000,5,Tunai
+2025-06-21,Bogor,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,6,120000,3,COD
+2025-06-22,Cimahi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,E-wallet
+2025-06-22,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,10,180000,4,Tunai
+2025-06-22,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,2,30000,5,QRIS
+2025-06-22,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Tunai
+2025-06-23,Bogor,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,QRIS
+2025-06-23,Bogor,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,6,120000,2,Transfer
+2025-06-24,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,QRIS
+2025-06-24,Bogor,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,Tunai
+2025-06-24,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,5,75000,4,QRIS
+2025-06-24,Tasikmalaya,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,Transfer
+2025-06-24,Bekasi,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,9,180000,2,E-wallet
+2025-06-24,Bogor,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,COD
+2025-06-24,Cimahi,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,8,144000,5,E-wallet
+2025-06-25,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,4,Tunai
+2025-06-25,Depok,Marketplace B,Keripik,Keripik Singkong Balado,15000,4,60000,5,Transfer
+2025-06-26,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Tunai
+2025-06-26,Bogor,Offline,Camilan Pedas,Seblak Kering,17000,3,51000,,Transfer
+2025-06-26,Bandung,Offline,Minuman,Bandrek Sachet,25000,7,175000,4,Tunai
+2025-06-26,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,E-wallet
+2025-06-26,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,2,30000,3,Tunai
+2025-06-27,Tasikmalaya,Marketplace A,Camilan Pedas,Seblak Kering,17000,2,34000,4,Transfer
+2025-06-27,Garut,Offline,Minuman,Bandrek Sachet,25000,6,150000,5,QRIS
+2025-06-27,bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,Tunai
+2025-06-27,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,5,Tunai
+2025-06-27,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,4,Tunai
+2025-06-28,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,7,105000,4,QRIS
+2025-06-28,Bogor,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,QRIS
+2025-06-29,Bandung,Marketplace B,Keripik,Keripik Tempe,12000,2,24000,4,E-wallet
+2025-06-29,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,7,105000,5,E-wallet
+2025-06-29,Tasikmalaya,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,4,Transfer
+2025-06-30,Tasikmalaya,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,COD
+2025-06-30,Garut,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,E-wallet
+2025-07-01,Bogor,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,E-wallet
+2025-07-01,Bekasi,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,4,72000,4,Transfer
+2025-07-02,Cimahi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,3,COD
+2025-07-02,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,Tunai
+2025-07-02,Bandung,Offline,Kue Kering,Nastar,65000,2,130000,5,QRIS
+2025-07-02,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,QRIS
+2025-07-02,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,4,Tunai
+2025-07-03,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,7,119000,4,QRIS
+2025-07-03,Garut,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,E-wallet
+2025-07-03,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,2,30000,5,COD
+2025-07-04,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,3,45000,3,E-wallet
+2025-07-04,Bekasi,Marketplace B,Keripik,Keripik Tempe,12000,1,12000,3,QRIS
+2025-07-04,Garut,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,3,39000,5,E-wallet
+2025-07-04,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,4,Tunai
+2025-07-04,Bogor,Offline,Keripik,Keripik Pisang Cokelat,18000,7,126000,3,QRIS
+2025-07-05,Tasikmalaya,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,E-wallet
+2025-07-05,Tasikmalaya,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,E-wallet
+2025-07-05,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,E-wallet
+2025-07-05,Tasikmalaya,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,2,Tunai
+2025-07-05,Bogor,Marketplace A,Kue Kering,Nastar,65000,3,260000,5,E-wallet
+2025-07-05,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,3,COD
+2025-07-06,Cimahi,Marketplace A,Kue Kering,Kastengel,70000,3,210000,5,E-wallet
+2025-07-06,Bogor,Offline,Camilan Pedas,Makaroni Pedas,13000,3,39000,4,Tunai
+2025-07-06,Tasikmalaya,Marketplace B,Keripik,Keripik Singkong Balado,15000,5,75000,4,E-wallet
+2025-07-06,Depok,Marketplace A,Minuman,Bandrek Sachet,25000,1,25000,5,E-wallet
+2025-07-06,Bekasi,Offline,Keripik,Keripik Tempe,12000,3,36000,5,Tunai
+2025-07-06,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,QRIS
+2025-07-07,Bekasi,Offline,Camilan Pedas,Makaroni Pedas,13000,5,65000,5,Tunai
+2025-07-07,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,,QRIS
+2025-07-08,Depok,Marketplace B,Kue Kering,Nastar,65000,1,65000,5,QRIS
+2025-07-08,Bandung,Offline,Minuman,Bandrek Sachet,25000,3,75000,4,QRIS
+2025-07-08,Cimahi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,E-wallet
+2025-07-08,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,6,120000,4,Tunai
+2025-07-09,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,10,150000,4,COD
+2025-07-09,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,3,54000,5,QRIS
+2025-07-09,Depok,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,4,QRIS
+2025-07-10,Tasikmalaya,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,Tunai
+2025-07-10,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,Tunai
+2025-07-10,Bogor,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,COD
+2025-07-10,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,QRIS
+2025-07-10,Depok,Marketplace A,Camilan Pedas,Seblak Kering,17000,11,187000,4,QRIS
+2025-07-10,Depok,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,QRIS
+2025-07-10,Bekasi,Marketplace B,Keripik,Keripik Tempe,12000,2,24000,4,E-wallet
+2025-07-10,Garut,Offline,Camilan Pedas,Seblak Kering,17000,3,51000,3,Tunai
+2025-07-10,Depok,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,QRIS
+2025-07-11,Depok,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,5,Tunai
+2025-07-11,Bogor,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,4,E-wallet
+2025-07-12,Bogor,Offline,Minuman,Bandrek Sachet,25000,1,25000,5,QRIS
+2025-07-12,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-07-12,Bekasi,Offline,Keripik,Keripik Singkong Balado,15000,2,30000,5,Tunai
+2025-07-12,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,1,E-wallet
+2025-07-12,Bogor,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,Tunai
+2025-07-12,Depok,Offline,Keripik,Keripik Tempe,12000,1,12000,5,Transfer
+2025-07-13,Garut,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,7,140000,4,COD
+2025-07-13,Bogor,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,Tunai
+2025-07-14,Bandung,Offline,Kue Kering,Kastengel,70000,1,70000,5,Tunai
+2025-07-14,Tasikmalaya,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,QRIS
+2025-07-14,Garut,Offline,Camilan Pedas,Seblak Kering,17000,3,51000,4,QRIS
+2025-07-15,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,2,34000,4,QRIS
+2025-07-15,Garut,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,4,QRIS
+2025-07-15,Bogor,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,QRIS
+2025-07-15,Cimahi,Offline,Keripik,Keripik Pisang Cokelat,18000,3,54000,5,QRIS
+2025-07-16,Bandung,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,QRIS
+2025-07-17,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,,QRIS
+2025-07-17,Bekasi,Offline,Minuman,Bandrek Sachet,25000,4,100000,5,QRIS
+2025-07-17,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,400000,2,QRIS
+2025-07-17,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,QRIS
+2025-07-17,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,QRIS
+2025-07-18,Tasikmalaya,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-07-18,Cimahi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,COD
+2025-07-19,Bogor,Offline,Keripik,Keripik Tempe,12000,4,48000,,Tunai
+2025-07-19,Bekasi,Marketplace B,Camilan Pedas,Seblak Kering,17000,3,51000,5,E-wallet
+2025-07-19,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,6,90000,4,Tunai
+2025-07-20,Bogor,Marketplace A,Camilan Pedas,Seblak Kering,17000,2,34000,2,E-wallet
+2025-07-20,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,Tunai
+2025-07-20,Depok,Offline,Camilan Pedas,Makaroni Pedas,13000,4,52000,5,Transfer
+2025-07-21,Bogor,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,Tunai
+2025-07-21,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,3,45000,3,E-wallet
+2025-07-21,Garut,Offline,Keripik,Keripik Tempe,12000,1,12000,4,Tunai
+2025-07-21,Depok,Offline,Keripik,Keripik Singkong Balado,15000,5,75000,4,QRIS
+2025-07-21,Bandung,Marketplace A,Keripik,Keripik Tempe,12000,7,84000,5,Transfer
+2025-07-22,Depok,Marketplace A,Keripik,Keripik Tempe,12000,1,12000,5,Transfer
+2025-07-22,Tasikmalaya,Offline,Kue Kering,Nastar,65000,1,65000,4,QRIS
+2025-07-22,Bekasi,Marketplace A,Minuman,Bandrek Sachet,25000,1,25000,4,E-wallet
+2025-07-22,Depok,Marketplace A,Minuman,Bandrek Sachet,25000,7,175000,,COD
+2025-07-23,Garut,Offline,Kue Kering,Kastengel,70000,3,210000,3,Tunai
+2025-07-23,Tasikmalaya,Marketplace A,Camilan Pedas,Seblak Kering,17000,5,85000,5,E-wallet
+2025-07-23,Bogor,Offline,Keripik,Keripik Tempe,12000,5,60000,4,Tunai
+2025-07-23,Kota Bandung,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,5,90000,4,Transfer
+2025-07-23,Cimahi,Offline,Keripik,Keripik Pisang Cokelat,18000,5,90000,4,Tunai
+2025-07-23,Depok,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,3,39000,4,E-wallet
+2025-07-24,Bandung,Offline,Minuman,Bandrek Sachet,25000,1,25000,4,Tunai
+2025-07-24,Cimahi,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,E-wallet
+2025-07-24,Cimahi,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,QRIS
+2025-07-25,Bekasi,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,34000,5,E-wallet
+2025-07-25,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,8,144000,5,Transfer
+2025-07-27,Tasikmalaya,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,Tunai
+2025-07-27,Bogor,Marketplace A,Keripik,Keripik Singkong Balado,15000,7,105000,4,QRIS
+2025-07-27,Bandung,Marketplace B,Keripik,Keripik Tempe,12000,1,12000,5,Transfer
+2025-07-28,Cimahi,Marketplace B,Keripik,Keripik Singkong Balado,15000,5,75000,5,E-wallet
+2025-07-28,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,3,Tunai
+2025-07-28,Garut,Offline,Keripik,Keripik Singkong Balado,15000,2,30000,5,Tunai
+2025-07-29,Bandung,Marketplace B,Kue Kering,Kastengel,70000,1,70000,4,Transfer
+2025-07-29,Bogor,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,E-wallet
+2025-07-29,Bogor,Offline,Camilan Pedas,Seblak Kering,17000,2,34000,4,QRIS
+2025-07-29,Depok,Marketplace B,Keripik,Keripik Singkong Balado,15000,2,30000,4,COD
+2025-07-29,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,QRIS
+2025-07-29,Tasikmalaya,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,4,E-wallet
+2025-07-29,Cimahi,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,3,E-wallet
+2025-07-30,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,2,34000,4,Tunai
+2025-07-31,Cimahi,Marketplace A,Camilan Pedas,Seblak Kering,17000,2,34000,4,COD
+2025-07-31,Bogor,Offline,Keripik,Keripik Tempe,12000,2,24000,4,Tunai
+2025-07-31,Bogor,Marketplace A,Camilan Pedas,Seblak Kering,17000,2,34000,5,E-wallet
+2025-08-01,Garut,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,Transfer
+2025-08-01,Bogor,Offline,Camilan Pedas,Makaroni Pedas,13000,6,78000,4,Tunai
+2025-08-01,Bekasi,Marketplace A,Keripik,Keripik Singkong Balado,15000,5,75000,5,QRIS
+2025-08-02,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,4,72000,5,E-wallet
+2025-08-02,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,6,90000,5,Tunai
+2025-08-02,Depok,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,Transfer
+2025-08-02,Bekasi,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,QRIS
+2025-08-02,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,3,51000,3,QRIS
+2025-08-02,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Transfer
+2025-08-03,Bekasi,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,Tunai
+2025-08-03,Bogor,Offline,Keripik,Keripik Tempe,12000,2,24000,4,Tunai
+2025-08-03,Tasikmalaya,Marketplace B,Keripik,Keripik Singkong Balado,15000,1,15000,4,E-wallet
+2025-08-03,Depok,Marketplace A,Kue Kering,Nastar,65000,3,195000,5,COD
+2025-08-03,Tasikmalaya,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,E-wallet
+2025-08-03,Depok,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,4,Transfer
+2025-08-03,Tasikmalaya,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,2,QRIS
+2025-08-04,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-08-04,BANDUNG,Offline,Keripik,Keripik Singkong Balado,15000,6,90000,5,Tunai
+2025-08-04,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,480,9600000,3,Tunai
+2025-08-05,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,QRIS
+2025-08-05,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Tunai
+2025-08-05,Depok,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,5,COD
+2025-08-05,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,12,156000,4,E-wallet
+2025-08-05,Depok,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,QRIS
+2025-08-06,Tasikmalaya,Offline,Camilan Pedas,Seblak Kering,17000,3,51000,4,QRIS
+2025-08-06,Tasikmalaya,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,4,Transfer
+2025-08-06,Bekasi,Marketplace B,Camilan Pedas,Seblak Kering,17000,3,51000,5,COD
+2025-08-07,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Tunai
+2025-08-07,Garut,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,Transfer
+2025-08-07,Tasikmalaya,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,1,13000,3,Transfer
+2025-08-08,Bogor,Offline,Keripik,Keripik Tempe,12000,2,24000,3,Tunai
+2025-08-08,Bogor,Offline,Keripik,Keripik Pisang Cokelat,18000,3,54000,5,Tunai
+2025-08-08,Garut,Marketplace B,Keripik,Keripik Singkong Balado,15000,4,60000,5,E-wallet
+2025-08-09,Garut,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,3,39000,5,Transfer
+2025-08-09,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,COD
+2025-08-09,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,2,36000,3,COD
+2025-08-09,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Transfer
+2025-08-10,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,QRIS
+2025-08-10,Bogor,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,Tunai
+2025-08-11,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,12,180000,4,E-wallet
+2025-08-11,Bekasi,Offline,Keripik,Keripik Tempe,12000,2,24000,4,QRIS
+2025-08-11,Cimahi,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,QRIS
+2025-08-11,Cimahi,Offline,Camilan Pedas,Seblak Kering,17000,5,85000,4,Tunai
+2025-08-11,Bekasi,Offline,Camilan Pedas,Seblak Kering,17000,2,34000,3,Tunai
+2025-08-12,Garut,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,Tunai
+2025-08-12,Bogor,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,3,54000,4,E-wallet
+2025-08-13,Kota Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,E-wallet
+2025-08-13,Depok,Offline,Camilan Pedas,Seblak Kering,17000,4,68000,3,Tunai
+2025-08-13,Bandung,Marketplace A,Keripik,Keripik Tempe,12000,6,72000,5,COD
+2025-08-13,Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,12,156000,5,Tunai
+2025-08-13,Tasikmalaya,Offline,Camilan Pedas,Makaroni Pedas,13000,4,52000,5,QRIS
+2025-08-13,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Transfer
+2025-08-14,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,Tunai
+2025-08-14,Depok,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,QRIS
+2025-08-15,Garut,Marketplace A,Keripik,Keripik Tempe,12000,1,12000,4,COD
+2025-08-15,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,4,Tunai
+2025-08-15,Garut,Offline,Minuman,Bandrek Sachet,25000,2,50000,5,Tunai
+2025-08-15,bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,4,52000,,QRIS
+2025-08-15,Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,5,65000,3,QRIS
+2025-08-15,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,4,52000,3,E-wallet
+2025-08-16,Cimahi,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,4,Tunai
+2025-08-16,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,,Tunai
+2025-08-17,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,2,30000,5,QRIS
+2025-08-17,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,6,90000,4,E-wallet
+2025-08-17,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,4,Tunai
+2025-08-17,Bekasi,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,4,COD
+2025-08-17,Bekasi,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,5,COD
+2025-08-17,Bandung,Marketplace A,Camilan Pedas,Seblak Kering,17000,11,187000,4,E-wallet
+2025-08-18,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,1,15000,4,E-wallet
+2025-08-18,Bogor,Offline,Minuman,Bandrek Sachet,25000,2,50000,4,QRIS
+2025-08-18,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,250,5000000,1,Tunai
+2025-08-19,Bogor,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,E-wallet
+2025-08-19,Depok,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Transfer
+2025-08-19,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,12,240000,4,QRIS
+2025-08-19,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,6,78000,4,E-wallet
+2025-08-19,Cimahi,Offline,Kue Kering,Nastar,65000,1,65000,3,QRIS
+2025-08-20,Depok,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,5,Tunai
+2025-08-20,Depok,Offline,Keripik,Keripik Singkong Balado,15000,6,900000,4,QRIS
+2025-08-20,Bekasi,Marketplace A,Kue Kering,Kastengel,70000,3,210000,5,E-wallet
+2025-08-21,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,5,75000,4,Tunai
+2025-08-21,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,Tunai
+2025-08-22,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,3,QRIS
+2025-08-22,Depok,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,QRIS
+2025-08-23,Garut,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Transfer
+2025-08-23,Bogor,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,9,180000,3,COD
+2025-08-23,Tasikmalaya,Marketplace B,Kue Kering,Kastengel,70000,3,210000,3,E-wallet
+2025-08-23,Bandung,Marketplace B,Camilan Pedas,Seblak Kering,17000,3,51000,3,COD
+2025-08-24,Tasikmalaya,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,3,E-wallet
+2025-08-24,Cimahi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,Transfer
+2025-08-25,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,3,QRIS
+2025-08-25,Garut,Marketplace A,Minuman,Bandrek Sachet,25000,6,150000,4,COD
+2025-08-25,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,4,Transfer
+2025-08-25,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,8,120000,5,Tunai
+2025-08-25,Cimahi,Offline,Minuman,Bandrek Sachet,25000,3,75000,3,QRIS
+2025-08-26,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,3,54000,3,Tunai
+2025-08-26,Bandung,Offline,Minuman,Bandrek Sachet,25000,3,75000,5,Tunai
+2025-08-27,Bogor,Offline,Keripik,Keripik Tempe,12000,1,12000,4,QRIS
+2025-08-27,Bekasi,Offline,Keripik,Keripik Singkong Balado,15000,4,60000,5,Tunai
+2025-08-28,Cimahi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,999,12987000,4,Transfer
+2025-08-28,Tasikmalaya,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,2,Transfer
+2025-08-28,Bogor,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,4,Transfer
+2025-08-28,Bekasi,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,QRIS
+2025-08-28,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Transfer
+2025-08-29,Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,QRIS
+2025-08-29,Garut,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,Transfer
+2025-08-29,Cimahi,Offline,Camilan Pedas,Seblak Kering,17000,2,34000,5,Tunai
+2025-08-29,Bogor,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,COD
+2025-08-30,Bogor,Marketplace B,Minuman,Bandrek Sachet,25000,2,50000,5,Transfer
+2025-08-30,Tasikmalaya,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,2,36000,4,Transfer
+2025-08-30,Bandung,Marketplace B,Camilan Pedas,Seblak Kering,17000,3,51000,4,QRIS
+2025-08-30,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,3,39000,5,COD
+2025-08-30,Bandung,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,5,Transfer
+2025-08-30,Tasikmalaya,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,2,Tunai
+2025-08-30,Bogor,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,5,Transfer
+2025-08-31,Bogor,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,6,78000,5,COD
+2025-08-31,Bekasi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,3,Transfer
+2025-08-31,Bogor,Offline,Keripik,Keripik Tempe,12000,300,3600000,4,Tunai
+2025-08-31,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Tunai
+2025-09-01,Bandung,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,Transfer
+2025-09-01,Bandung,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,4,52000,4,E-wallet
+2025-09-01,Bekasi,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,5,Tunai
+2025-09-01,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,QRIS
+2025-09-01,Garut,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,5,QRIS
+2025-09-01,Bandung,Marketplace A,Camilan Pedas,Seblak Kering,17000,2,34000,4,Transfer
+2025-09-01,Depok,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,2,26000,5,E-wallet
+2025-09-01,Bogor,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,4,E-wallet
+2025-09-02,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Tunai
+2025-09-02,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-09-02,Bogor,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,5,Transfer
+2025-09-02,Bekasi,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,4,Transfer
+2025-09-02,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,4,Tunai
+2025-09-02,Tasikmalaya,Offline,Keripik,Keripik Singkong Balado,15000,5,75000,5,QRIS
+2025-09-03,Garut,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,2,26000,3,Transfer
+2025-09-03,Tasikmalaya,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,Transfer
+2025-09-03,Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,5,Tunai
+2025-09-03,Bekasi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,E-wallet
+2025-09-04,Tasikmalaya,Offline,Keripik,Keripik Tempe,12000,3,36000,5,QRIS
+2025-09-05,Cimahi,Marketplace A,Keripik,Keripik Tempe,12000,1,12000,4,COD
+2025-09-05,Garut,Offline,Keripik,Keripik Tempe,12000,1,12000,4,QRIS
+2025-09-05,Bogor,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,E-wallet
+2025-09-05,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,12,240000,3,Tunai
+2025-09-06,Bekasi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,COD
+2025-09-06,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,QRIS
+2025-09-06,Garut,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,5,90000,4,Transfer
+2025-09-07,Bekasi,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,QRIS
+2025-09-07,Tasikmalaya,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,QRIS
+2025-09-07,Bogor,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,E-wallet
+2025-09-07,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,5,E-wallet
+2025-09-07,Bogor,Marketplace B,Kue Kering,Nastar,65000,2,130000,5,E-wallet
+2025-09-08,Bogor,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,E-wallet
+2025-09-08,Tasikmalaya,Marketplace A,Minuman,Bandrek Sachet,25000,3,75000,5,Transfer
+2025-09-08,Tasikmalaya,Offline,Keripik,Keripik Tempe,12000,1,12000,5,QRIS
+2025-09-09,Depok,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,Transfer
+2025-09-10,Bogor,Marketplace B,Keripik,Keripik Singkong Balado,15000,1,15000,4,E-wallet
+2025-09-10,Tasikmalaya,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,Transfer
+2025-09-10,Cimahi,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,4,E-wallet
+2025-09-10,Bekasi,Marketplace B,Camilan Pedas,Seblak Kering,17000,3,51000,4,COD
+2025-09-10,Tasikmalaya,Offline,Keripik,Keripik Tempe,12000,6,72000,5,Tunai
+2025-09-10,Bekasi,Offline,Minuman,Bandrek Sachet,25000,1,25000,4,Tunai
+2025-09-11,Bogor,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,4,72000,4,E-wallet
+2025-09-12,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,Tunai
+2025-09-12,Kota Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,6,120000,3,QRIS
+2025-09-12,Bogor,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,COD
+2025-09-12,Depok,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,4,Transfer
+2025-09-13,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Tunai
+2025-09-13,Bekasi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,3,390000,3,E-wallet
+2025-09-14,Depok,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,E-wallet
+2025-09-14,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,5,QRIS
+2025-09-14,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,4,QRIS
+2025-09-15,Cimahi,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,4,QRIS
+2025-09-15,Garut,Marketplace A,Camilan Pedas,Seblak Kering,17000,4,68000,4,COD
+2025-09-15,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Transfer
+2025-09-16,Garut,Offline,Keripik,Keripik Pisang Cokelat,18000,3,54000,5,Tunai
+2025-09-17,Bekasi,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,3,Tunai
+2025-09-17,Bogor,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,Transfer
+2025-09-17,Depok,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,E-wallet
+2025-09-17,Bogor,Marketplace A,Keripik,Keripik Singkong Balado,15000,2,30000,4,QRIS
+2025-09-18,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,10,200000,2,Tunai
+2025-09-18,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Transfer
+2025-09-18,Depok,Marketplace B,Minuman,Bandrek Sachet,25000,2,50000,5,COD
+2025-09-18,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,QRIS
+2025-09-18,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,QRIS
+2025-09-18,Depok,Marketplace A,Keripik,Keripik Singkong Balado,15000,2,30000,5,Transfer
+2025-09-19,Bandung,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,4,72000,5,E-wallet
+2025-09-20,BANDUNG,Marketplace B,Minuman,Bandrek Sachet,25000,1,25000,4,COD
+2025-09-20,Bogor,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,4,Tunai
+2025-09-20,Bogor,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,3,54000,5,Transfer
+2025-09-20,Garut,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,COD
+2025-09-21,Bekasi,Marketplace B,Minuman,Bandrek Sachet,25000,6,150000,4,QRIS
+2025-09-21,Tasikmalaya,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,5,90000,5,E-wallet
+2025-09-21,Bandung,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,1,13000,3,E-wallet
+2025-09-22,Tasikmalaya,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,Tunai
+2025-09-22,Tasikmalaya,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,3,39000,4,QRIS
+2025-09-22,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,2,QRIS
+2025-09-22,Bogor,Offline,Keripik,Keripik Singkong Balado,15000,4,60000,4,Tunai
+2025-09-22,Bekasi,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,E-wallet
+2025-09-22,Depok,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,E-wallet
+2025-09-22,Cimahi,Offline,Kue Kering,Nastar,65000,3,195000,5,Tunai
+2025-09-22,Tasikmalaya,Offline,Keripik,Keripik Tempe,12000,1,12000,,Tunai
+2025-09-22,Bogor,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,QRIS
+2025-09-23,Bandung,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,4,72000,4,COD
+2025-09-23,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,4,60000,5,QRIS
+2025-09-23,Bandung,Marketplace B,Minuman,Bandrek Sachet,25000,1,25000,4,Transfer
+2025-09-23,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,Tunai
+2025-09-23,Garut,Marketplace B,Camilan Pedas,Seblak Kering,17000,3,51000,4,Transfer
+2025-09-23,Cimahi,Marketplace A,Camilan Pedas,Seblak Kering,17000,7,119000,5,E-wallet
+2025-09-24,Bogor,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,4,COD
+2025-09-24,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,4,Tunai
+2025-09-24,Bekasi,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,Tunai
+2025-09-24,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,QRIS
+2025-09-24,Tasikmalaya,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,Transfer
+2025-09-24,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,E-wallet
+2025-09-24,Bogor,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,5,Tunai
+2025-09-24,Bekasi,Marketplace A,Kue Kering,Kastengel,70000,3,210000,5,Transfer
+2025-09-25,Cimahi,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,4,52000,5,COD
+2025-09-26,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,QRIS
+2025-09-26,Garut,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,4,QRIS
+2025-09-26,Bekasi,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,Transfer
+2025-09-26,Bandung,Offline,Keripik,Keripik Tempe,12000,3,36000,4,QRIS
+2025-09-27,Bekasi,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,8,104000,4,QRIS
+2025-09-27,Garut,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,4,E-wallet
+2025-09-27,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,QRIS
+2025-09-27,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,4,QRIS
+2025-09-27,Bandung,Marketplace A,Kue Kering,Nastar,65000,2,130000,4,QRIS
+2025-09-27,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,Tunai
+2025-09-28,Bandung,Marketplace A,Camilan Pedas,Seblak Kering,17000,2,34000,4,COD
+2025-09-28,Garut,Offline,Keripik,Keripik Tempe,12000,11,132000,4,Tunai
+2025-09-28,Bandung,Marketplace A,Camilan Pedas,Seblak Kering,17000,6,102000,4,E-wallet
+2025-09-29,Bogor,Marketplace B,Keripik,Keripik Singkong Balado,15000,1,15000,3,Transfer
+2025-09-29,Cimahi,Marketplace B,Minuman,Bandrek Sachet,25000,3,75000,,COD
+2025-09-29,Bogor,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,E-wallet
+2025-09-29,Tasikmalaya,Marketplace B,Camilan Pedas,Seblak Kering,17000,4,68000,5,E-wallet
+2025-09-29,Depok,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,QRIS
+2025-09-29,Bandung,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,5,E-wallet
+2025-09-29,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,4,Transfer
+2025-09-29,Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,5,65000,5,QRIS
+2025-09-30,Garut,Offline,Keripik,Keripik Singkong Balado,15000,6,90000,5,Tunai
+2025-09-30,Bandung,Marketplace A,Camilan Pedas,Seblak Kering,17000,4,68000,3,E-wallet
+2025-09-30,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,E-wallet
+2025-09-30,Bekasi,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,5,E-wallet
+2025-09-30,Depok,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,3,E-wallet
+2025-09-30,Bandung,Offline,Keripik,Keripik Tempe,12000,2,24000,4,Tunai
+2025-09-30,Tasikmalaya,Offline,Minuman,Bandrek Sachet,25000,10,250000,4,Tunai
+2025-09-30,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,4,QRIS
+2025-10-01,Garut,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,COD
+2025-10-01,Depok,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,3,54000,4,Transfer
+2025-10-01,Bekasi,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-10-01,Bogor,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,QRIS
+2025-10-02,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,Transfer
+2025-10-02,Tasikmalaya,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,Tunai
+2025-10-02,Bandung,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,4,COD
+2025-10-02,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-10-02,Bandung,Marketplace A,Keripik,Keripik Tempe,12000,2,24000,5,COD
+2025-10-02,Tasikmalaya,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,3,39000,4,E-wallet
+2025-10-02,Bekasi,Marketplace A,Minuman,Bandrek Sachet,25000,3,75000,4,COD
+2025-10-02,Bandung,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,6,108000,4,QRIS
+2025-10-03,bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-10-03,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,3,54000,4,Tunai
+2025-10-03,Garut,Marketplace A,Keripik,Keripik Singkong Balado,15000,5,75000,5,COD
+2025-10-04,bandung,Offline,Kue Kering,Kastengel,70000,2,140000,5,Tunai
+2025-10-04,Tasikmalaya,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,Tunai
+2025-10-04,Tasikmalaya,Marketplace B,Kue Kering,Nastar,65000,3,195000,5,COD
+2025-10-04,Bogor,Offline,Camilan Pedas,Seblak Kering,17000,4,68000,5,Tunai
+2025-10-04,Bogor,Offline,Camilan Pedas,Makaroni Pedas,13000,4,52000,4,Tunai
+2025-10-04,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-10-04,Bogor,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,QRIS
+2025-10-05,Bekasi,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,3,54000,4,E-wallet
+2025-10-05,Bekasi,Marketplace A,Camilan Pedas,Seblak Kering,17000,9,153000,5,COD
+2025-10-05,Depok,Offline,Kue Kering,Nastar,65000,3,195000,4,QRIS
+2025-10-06,Bogor,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,7,140000,3,QRIS
+2025-10-06,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,2,30000,4,E-wallet
+2025-10-07,Bandung,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,E-wallet
+2025-10-07,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,4,60000,4,E-wallet
+2025-10-07,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,6,120000,3,Tunai
+2025-10-07,Bekasi,Marketplace B,Minuman,Bandrek Sachet,25000,8,200000,4,COD
+2025-10-07,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,4,60000,4,Transfer
+2025-10-07,Garut,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,E-wallet
+2025-10-07,Depok,Marketplace A,Kue Kering,Kastengel,70000,2,140000,5,E-wallet
+2025-10-08,Bekasi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,E-wallet
+2025-10-08,Bekasi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,COD
+2025-10-09,Depok,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,3,E-wallet
+2025-10-09,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,Transfer
+2025-10-09,Bogor,Offline,Camilan Pedas,Seblak Kering,17000,4,68000,5,Tunai
+2025-10-09,Bandung,Marketplace A,Camilan Pedas,Seblak Kering,17000,3,51000,3,E-wallet
+2025-10-10,Bekasi,Offline,Keripik,Keripik Pisang Cokelat,18000,6,108000,5,QRIS
+2025-10-10,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,12,180000,5,E-wallet
+2025-10-10,Tasikmalaya,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,10,180000,4,Transfer
+2025-10-10,Garut,Marketplace B,Camilan Pedas,Seblak Kering,17000,3,51000,3,E-wallet
+2025-10-10,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,3,E-wallet
+2025-10-11,Tasikmalaya,Offline,Kue Kering,Kastengel,70000,3,210000,4,QRIS
+2025-10-11,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,12,180000,4,E-wallet
+2025-10-11,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Transfer
+2025-10-13,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,Tunai
+2025-10-13,Cimahi,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,QRIS
+2025-10-13,Depok,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,5,QRIS
+2025-10-15,Cimahi,Marketplace B,Kue Kering,Nastar,65000,3,195000,5,E-wallet
+2025-10-15,Bogor,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,7,91000,5,Transfer
+2025-10-15,Depok,Offline,Camilan Pedas,Seblak Kering,17000,3,51000,4,QRIS
+2025-10-15,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,4,Tunai
+2025-10-16,BANDUNG,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,Tunai
+2025-10-16,BANDUNG,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,Tunai
+2025-10-16,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,3,54000,5,Tunai
+2025-10-16,Bogor,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,5,QRIS
+2025-10-16,Garut,Marketplace A,Keripik,Keripik Singkong Balado,15000,3,45000,5,COD
+2025-10-16,Bogor,Offline,Camilan Pedas,Seblak Kering,17000,4,68000,3,Tunai
+2025-10-17,Tasikmalaya,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,Transfer
+2025-10-17,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,3,Tunai
+2025-10-18,Depok,Offline,Camilan Pedas,Seblak Kering,17000,3,51000,4,Tunai
+2025-10-18,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Tunai
+2025-10-18,Bekasi,Marketplace A,Camilan Pedas,Seblak Kering,17000,5,85000,5,Transfer
+2025-10-18,Bekasi,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,QRIS
+2025-10-19,Depok,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,5,E-wallet
+2025-10-19,Depok,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,QRIS
+2025-10-19,Cimahi,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,5,E-wallet
+2025-10-19,Bandung,Marketplace B,Minuman,Bandrek Sachet,25000,3,100000,3,Transfer
+2025-10-20,Kota Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,3,QRIS
+2025-10-20,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,Tunai
+2025-10-20,Depok,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,4,Transfer
+2025-10-20,Bogor,Offline,Keripik,Keripik Tempe,12000,3,36000,4,QRIS
+2025-10-21,Garut,Marketplace B,Keripik,Keripik Tempe,12000,4,48000,4,E-wallet
+2025-10-21,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,5,Transfer
+2025-10-21,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,Tunai
+2025-10-21,Tasikmalaya,Marketplace A,Keripik,Keripik Singkong Balado,15000,5,75000,5,COD
+2025-10-21,BANDUNG,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,4,E-wallet
+2025-10-22,Bogor,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Tunai
+2025-10-22,Cimahi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,Transfer
+2025-10-22,Bandung,Offline,Keripik,Keripik Tempe,12000,5,60000,4,QRIS
+2025-10-23,Bekasi,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,COD
+2025-10-23,Bogor,Marketplace B,Camilan Pedas,Seblak Kering,17000,4,68000,4,E-wallet
+2025-10-23,Bekasi,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,3,QRIS
+2025-10-23,Garut,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,Transfer
+2025-10-24,Depok,Marketplace A,Kue Kering,Nastar,65000,2,130000,5,QRIS
+2025-10-24,Bogor,Offline,Keripik,Keripik Singkong Balado,15000,4,60000,4,QRIS
+2025-10-24,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Tunai
+2025-10-24,Cimahi,Marketplace B,Keripik,Keripik Singkong Balado,15000,8,120000,3,COD
+2025-10-24,Cimahi,Marketplace B,Keripik,Keripik Singkong Balado,15000,8,120000,3,COD
+2025-10-24,Kota Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,4,60000,4,E-wallet
+2025-10-25,Bogor,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,4,COD
+2025-10-25,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,2,30000,4,E-wallet
+2025-10-25,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,Tunai
+2025-10-25,Bogor,Offline,Keripik,Keripik Tempe,12000,8,96000,3,Tunai
+2025-10-26,Depok,Offline,Keripik,Keripik Singkong Balado,15000,4,60000,4,Tunai
+2025-10-26,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,QRIS
+2025-10-26,Garut,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,,E-wallet
+2025-10-26,Garut,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,,E-wallet
+2025-10-26,Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,QRIS
+2025-10-26,Tasikmalaya,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,6,78000,4,Transfer
+2025-10-27,Garut,Offline,Camilan Pedas,Seblak Kering,17000,5,85000,5,Tunai
+2025-10-27,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,3,54000,4,COD
+2025-10-27,Bekasi,Offline,Keripik,Keripik Tempe,12000,1,12000,5,QRIS
+2025-10-27,Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,6,78000,3,Tunai
+2025-10-27,Garut,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,Transfer
+2025-10-27,Bandung,Marketplace A,Keripik,Keripik Tempe,12000,5,60000,4,COD
+2025-10-27,Bandung,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,2,26000,3,Transfer
+2025-10-28,Cimahi,Marketplace A,Kue Kering,Nastar,65000,3,195000,4,QRIS
+2025-10-28,Bekasi,Marketplace A,Kue Kering,Nastar,65000,1,65000,4,Transfer
+2025-10-28,Bekasi,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,3,QRIS
+2025-10-28,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,4,QRIS
+2025-10-28,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,3,54000,5,QRIS
+2025-10-28,Bekasi,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,QRIS
+2025-10-28,Cimahi,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,4,COD
+2025-10-29,Bandung,Marketplace A,Kue Kering,Nastar,65000,2,130000,4,Transfer
+2025-10-30,Tasikmalaya,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,E-wallet
+2025-10-30,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,3,E-wallet
+2025-10-30,Kota Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,4,52000,4,Tunai
+2025-10-30,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,5,E-wallet
+2025-10-30,Depok,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,7,91000,3,COD
+2025-10-31,BANDUNG,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,4,E-wallet
+2025-10-31,Tasikmalaya,Offline,Minuman,Bandrek Sachet,25000,6,150000,5,Transfer
+2025-10-31,Bandung,Offline,Keripik,Keripik Tempe,12000,11,132000,5,Tunai
+2025-10-31,BANDUNG,Marketplace A,Minuman,Bandrek Sachet,25000,10,250000,,E-wallet
+2025-10-31,Tasikmalaya,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,,COD
+2025-10-31,Bogor,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,5,Transfer
+2025-10-31,Bekasi,Offline,Keripik,Keripik Pisang Cokelat,18000,9,162000,5,QRIS
+2025-10-31,Depok,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,7,140000,3,E-wallet
+2025-10-31,Bogor,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,Transfer
+2025-10-31,Garut,Offline,Camilan Pedas,Seblak Kering,17000,3,51000,3,QRIS
+2025-11-01,Garut,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,E-wallet
+2025-11-01,Bandung,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,Transfer
+2025-11-01,Cimahi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,E-wallet
+2025-11-02,Garut,Offline,Keripik,Keripik Singkong Balado,15000,6,90000,4,Tunai
+2025-11-02,Bogor,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,4,Transfer
+2025-11-02,Bogor,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,4,Transfer
+2025-11-02,Bekasi,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Transfer
+2025-11-02,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,4,60000,3,QRIS
+2025-11-03,Cimahi,Marketplace A,Keripik,Keripik Singkong Balado,15000,2,30000,4,Transfer
+2025-11-03,Bandung,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,6,108000,4,Transfer
+2025-11-03,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,6,102000,4,Tunai
+2025-11-03,Garut,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,E-wallet
+2025-11-04,Cimahi,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,Transfer
+2025-11-04,Bekasi,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,4,Tunai
+2025-11-04,Bekasi,Marketplace B,Keripik,Keripik Singkong Balado,15000,11,165000,4,COD
+2025-11-05,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Tunai
+2025-11-05,Bekasi,Marketplace B,Keripik,Keripik Tempe,12000,1,12000,4,Transfer
+2025-11-05,Tasikmalaya,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,Tunai
+2025-11-06,Bekasi,Marketplace A,Camilan Pedas,Seblak Kering,17000,6,102000,4,E-wallet
+2025-11-06,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,4,Tunai
+2025-11-06,Bogor,Marketplace A,Camilan Pedas,Seblak Kering,17000,4,68000,3,Transfer
+2025-11-06,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Transfer
+2025-11-06,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Tunai
+2025-11-07,Tasikmalaya,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,QRIS
+2025-11-07,Bogor,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,QRIS
+2025-11-08,Garut,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,E-wallet
+2025-11-08,Depok,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,Tunai
+2025-11-08,Garut,Marketplace B,Camilan Pedas,Seblak Kering,17000,3,51000,3,Transfer
+2025-11-08,Depok,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,,Tunai
+2025-11-08,Bekasi,Marketplace B,Keripik,Keripik Singkong Balado,15000,2,30000,3,COD
+2025-11-08,Bandung,Marketplace B,Camilan Pedas,Seblak Kering,17000,5,85000,3,Transfer
+2025-11-08,Bandung,Marketplace B,Keripik,Keripik Tempe,12000,1,12000,4,Transfer
+2025-11-08,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,9,135000,5,E-wallet
+2025-11-08,Bogor,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,4,QRIS
+2025-11-09,Bogor,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,COD
+2025-11-09,Tasikmalaya,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Tunai
+2025-11-09,Depok,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,QRIS
+2025-11-09,Depok,Marketplace A,Keripik,Keripik Singkong Balado,15000,8,120000,4,Transfer
+2025-11-10,Bogor,Offline,Camilan Pedas,Seblak Kering,17000,8,136000,3,QRIS
+2025-11-10,Bekasi,Offline,Kue Kering,Kastengel,70000,1,70000,5,Tunai
+2025-11-10,Bandung,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,Transfer
+2025-11-11,Bogor,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,E-wallet
+2025-11-11,Bandung,Offline,Minuman,Bandrek Sachet,25000,1,25000,5,Tunai
+2025-11-11,Tasikmalaya,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,3,QRIS
+2025-11-11,Bogor,Marketplace B,Kue Kering,Nastar,65000,1,65000,3,Transfer
+2025-11-11,Bogor,Marketplace B,Keripik,Keripik Singkong Balado,15000,1,15000,5,Transfer
+2025-11-12,Bogor,Offline,Keripik,Keripik Singkong Balado,15000,6,90000,3,Tunai
+2025-11-12,Bandung,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,3,54000,5,COD
+2025-11-12,Bekasi,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,Tunai
+2025-11-12,Tasikmalaya,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,5,Tunai
+2025-11-12,Depok,Offline,Keripik,Keripik Tempe,12000,3,36000,3,Tunai
+2025-11-12,Cimahi,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Transfer
+2025-11-13,Bandung,Marketplace B,Keripik,Keripik Tempe,12000,2,24000,3,QRIS
+2025-11-13,Bekasi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,2,QRIS
+2025-11-13,Bekasi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,2,QRIS
+2025-11-13,Cimahi,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,QRIS
+2025-11-13,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,12,240000,3,Transfer
+2025-11-13,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,3,QRIS
+2025-11-14,Bogor,Offline,Camilan Pedas,Makaroni Pedas,13000,3,39000,5,QRIS
+2025-11-14,Bekasi,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,,E-wallet
+2025-11-14,Tasikmalaya,Offline,Kue Kering,Kastengel,70000,3,210000,4,Tunai
+2025-11-14,Garut,Offline,Keripik,Keripik Singkong Balado,15000,2,30000,5,Tunai
+2025-11-14,Bekasi,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,E-wallet
+2025-11-14,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,4,68000,5,QRIS
+2025-11-14,Bandung,Offline,Keripik,Keripik Tempe,12000,1,12000,5,Tunai
+2025-11-14,Depok,Marketplace A,Keripik,Keripik Singkong Balado,15000,2,30000,5,Transfer
+2025-11-14,Bandung,Marketplace A,Minuman,Bandrek Sachet,25000,6,150000,4,E-wallet
+2025-11-15,Bekasi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Transfer
+2025-11-15,Bogor,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,4,COD
+2025-11-15,Depok,Marketplace B,Kue Kering,Kastengel,70000,3,210000,4,Transfer
+2025-11-15,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,5,QRIS
+2025-11-15,BANDUNG,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,COD
+2025-11-16,Depok,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Transfer
+2025-11-16,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,4,QRIS
+2025-11-16,Depok,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,Transfer
+2025-11-16,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,E-wallet
+2025-11-16,Cimahi,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,5,90000,5,E-wallet
+2025-11-16,Bogor,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,5,Tunai
+2025-11-17,Bandung,Marketplace B,Camilan Pedas,Seblak Kering,17000,5,85000,4,COD
+2025-11-17,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,7,140000,4,COD
+2025-11-17,Bogor,Marketplace B,Kue Kering,Kastengel,70000,3,210000,5,E-wallet
+2025-11-17,Bekasi,Marketplace A,Kue Kering,Nastar,65000,3,195000,4,QRIS
+2025-11-17,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,COD
+2025-11-17,Depok,Marketplace A,Camilan Pedas,Seblak Kering,17000,5,85000,4,Transfer
+2025-11-18,Garut,Marketplace A,Camilan Pedas,Seblak Kering,17000,4,68000,4,E-wallet
+2025-11-18,Tasikmalaya,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,6,120000,3,COD
+2025-11-18,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,2,30000,3,Transfer
+2025-11-18,Depok,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,Tunai
+2025-11-18,Tasikmalaya,Marketplace B,Keripik,Keripik Singkong Balado,15000,2,30000,3,Transfer
+2025-11-19,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,8,160000,2,Tunai
+2025-11-19,Cimahi,Marketplace B,Minuman,Bandrek Sachet,25000,4,100000,5,E-wallet
+2025-11-19,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,6,108000,4,E-wallet
+2025-11-19,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,80000,4,Tunai
+2025-11-19,Tasikmalaya,Marketplace B,Keripik,Keripik Singkong Balado,15000,2,30000,5,QRIS
+2025-11-19,Bekasi,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,E-wallet
+2025-11-20,Tasikmalaya,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,Tunai
+2025-11-20,Bogor,Marketplace A,Keripik,Keripik Tempe,12000,1,12000,5,COD
+2025-11-20,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,4,Tunai
+2025-11-20,Bogor,Offline,Camilan Pedas,Seblak Kering,17000,2,34000,4,Tunai
+2025-11-21,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,3,45000,5,Transfer
+2025-11-21,Cimahi,Marketplace A,Camilan Pedas,Seblak Kering,17000,2,34000,5,E-wallet
+2025-11-21,Garut,Marketplace A,Kue Kering,Nastar,65000,2,130000,5,COD
+2025-11-21,Tasikmalaya,Marketplace B,Minuman,Bandrek Sachet,25000,11,275000,5,COD
+2025-11-21,Bogor,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,3,QRIS
+2025-11-22,Depok,Marketplace A,Keripik,Keripik Singkong Balado,15000,9,135000,4,Transfer
+2025-11-22,Bogor,Offline,Keripik,Keripik Singkong Balado,15000,7,105000,,Tunai
+2025-11-23,Cimahi,Marketplace B,Keripik,Keripik Singkong Balado,15000,2,30000,5,COD
+2025-11-23,Bogor,Marketplace B,Minuman,Bandrek Sachet,25000,2,50000,3,COD
+2025-11-23,Bandung,Offline,Keripik,Keripik Tempe,12000,2,24000,4,Tunai
+2025-11-23,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,2,30000,5,Tunai
+2025-11-23,Bogor,Marketplace B,Kue Kering,Kastengel,70000,1,70000,5,QRIS
+2025-11-23,Depok,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,E-wallet
+2025-11-24,Garut,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,Tunai
+2025-11-24,Cimahi,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,5,QRIS
+2025-11-24,Depok,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,,QRIS
+2025-11-24,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,2,Tunai
+2025-11-24,Cimahi,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,12,156000,4,Transfer
+2025-11-24,Bandung,Marketplace B,Minuman,Bandrek Sachet,25000,4,100000,4,COD
+2025-11-25,Bogor,Offline,Camilan Pedas,Seblak Kering,17000,3,51000,,Tunai
+2025-11-25,bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Tunai
+2025-11-26,Bandung,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,E-wallet
+2025-11-26,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,12,240000,3,QRIS
+2025-11-26,Bogor,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,E-wallet
+2025-11-26,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,7,140000,4,Transfer
+2025-11-27,Depok,Marketplace A,Keripik,Keripik Tempe,12000,1,12000,4,COD
+2025-11-27,Bandung,Marketplace B,Keripik,Keripik Tempe,12000,4,48000,,E-wallet
+2025-11-27,Bogor,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,3,Tunai
+2025-11-27,Tasikmalaya,Offline,Minuman,Bandrek Sachet,25000,2,50000,5,Tunai
+2025-11-28,Cimahi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Tunai
+2025-11-28,Bandung,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,5,E-wallet
+2025-11-28,Bekasi,Offline,Keripik,Keripik Tempe,12000,2,24000,5,QRIS
+2025-11-28,Depok,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,E-wallet
+2025-11-28,Bekasi,Marketplace B,Keripik,Keripik Tempe,12000,1,12000,4,COD
+2025-11-28,Tasikmalaya,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,5,E-wallet
+2025-11-29,Bekasi,Marketplace B,Keripik,Keripik Singkong Balado,15000,3,45000,4,E-wallet
+2025-11-29,Depok,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,E-wallet
+2025-11-29,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,4,E-wallet
+2025-11-29,Bandung,Marketplace B,Camilan Pedas,Seblak Kering,17000,7,119000,4,Transfer
+2025-11-30,Bekasi,Marketplace B,Keripik,Keripik Tempe,12000,5,60000,5,Transfer
+2025-11-30,Garut,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,4,Transfer
+2025-11-30,Depok,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,4,Transfer
+2025-11-30,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-12-01,Bekasi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,2,E-wallet
+2025-12-01,Bandung,Marketplace B,Kue Kering,Nastar,65000,3,195000,5,COD
+2025-12-01,bandung,Offline,Keripik,Keripik Singkong Balado,15000,6,90000,4,QRIS
+2025-12-01,Bekasi,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Tunai
+2025-12-01,Bandung,Offline,Kue Kering,Nastar,65000,2,130000,5,Tunai
+2025-12-01,Cimahi,Marketplace A,Minuman,Bandrek Sachet,25000,6,150000,5,Transfer
+2025-12-01,Cimahi,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,E-wallet
+2025-12-02,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,3,45000,4,QRIS
+2025-12-02,Bandung,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,Transfer
+2025-12-02,Bogor,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,3,54000,5,Transfer
+2025-12-03,Depok,Offline,Keripik,Keripik Tempe,12000,2,24000,5,QRIS
+2025-12-03,Bekasi,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,3,Transfer
+2025-12-03,Cimahi,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,4,72000,4,E-wallet
+2025-12-03,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,1,17000,5,QRIS
+2025-12-03,Cimahi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,5,65000,3,E-wallet
+2025-12-03,Garut,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,4,Tunai
+2025-12-03,Garut,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,4,Tunai
+2025-12-03,Bekasi,Offline,Keripik,Keripik Tempe,12000,2,24000,5,QRIS
+2025-12-03,Bandung,Marketplace A,Kue Kering,Nastar,65000,2,130000,4,Transfer
+2025-12-03,Cimahi,Marketplace B,Keripik,Keripik Singkong Balado,15000,1,15000,4,Transfer
+2025-12-04,BANDUNG,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,4,E-wallet
+2025-12-04,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,3,54000,5,Tunai
+2025-12-05,Bekasi,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,3,QRIS
+2025-12-05,Garut,Marketplace B,Minuman,Bandrek Sachet,25000,2,50000,,COD
+2025-12-05,Garut,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,COD
+2025-12-05,Bogor,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,Tunai
+2025-12-05,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,Tunai
+2025-12-05,Depok,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,2,26000,5,Transfer
+2025-12-06,Bogor,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,4,E-wallet
+2025-12-06,Garut,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,Transfer
+2025-12-06,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,2,Transfer
+2025-12-06,Bekasi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,1,13000,5,COD
+2025-12-06,Depok,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,4,QRIS
+2025-12-06,Depok,Marketplace A,Camilan Pedas,Seblak Kering,17000,3,51000,5,QRIS
+2025-12-06,Bandung,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,E-wallet
+2025-12-06,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,QRIS
+2025-12-07,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,6,90000,4,QRIS
+2025-12-07,Tasikmalaya,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,4,QRIS
+2025-12-07,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Transfer
+2025-12-07,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,4,Tunai
+2025-12-07,Bekasi,Marketplace B,Keripik,Keripik Tempe,12000,3,36000,5,Transfer
+2025-12-07,Bekasi,Marketplace A,Keripik,Keripik Singkong Balado,15000,5,75000,5,E-wallet
+2025-12-07,Garut,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,QRIS
+2025-12-07,Bekasi,Marketplace B,Keripik,Keripik Tempe,12000,1,12000,4,Transfer
+2025-12-07,Bogor,Marketplace B,Kue Kering,Kastengel,70000,2,140000,5,QRIS
+2025-12-08,Bandung,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,E-wallet
+2025-12-08,bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Transfer
+2025-12-08,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,4,80000,3,Tunai
+2025-12-08,Depok,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Transfer
+2025-12-09,Bekasi,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,4,Tunai
+2025-12-09,Tasikmalaya,Marketplace B,Keripik,Keripik Singkong Balado,15000,6,90000,5,Transfer
+2025-12-09,Bogor,Marketplace B,Keripik,Keripik Singkong Balado,15000,1,15000,4,E-wallet
+2025-12-09,Bekasi,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,5,COD
+2025-12-09,Bekasi,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,5,COD
+2025-12-09,Depok,Offline,Keripik,Keripik Singkong Balado,15000,4,60000,5,QRIS
+2025-12-09,Cimahi,Marketplace B,Kue Kering,Nastar,65000,1,65000,3,E-wallet
+2025-12-09,Depok,Marketplace A,Keripik,Keripik Singkong Balado,15000,4,60000,5,COD
+2025-12-09,Depok,Offline,Keripik,Keripik Singkong Balado,15000,3,45000,5,Tunai
+2025-12-09,Bekasi,Offline,Camilan Pedas,Makaroni Pedas,13000,2,39000,4,Tunai
+2025-12-10,Bekasi,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,4,Transfer
+2025-12-10,Tasikmalaya,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,E-wallet
+2025-12-10,Bekasi,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,5,Transfer
+2025-12-10,Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,Transfer
+2025-12-10,Depok,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,3,Transfer
+2025-12-11,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Transfer
+2025-12-11,Bandung,Marketplace A,Keripik,Keripik Tempe,12000,1,12000,4,COD
+2025-12-11,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,4,Tunai
+2025-12-11,Bogor,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,5,90000,5,COD
+2025-12-11,Depok,Offline,Minuman,Bandrek Sachet,25000,3,75000,3,QRIS
+2025-12-12,Bandung,Marketplace A,Camilan Pedas,Seblak Kering,17000,2,34000,5,E-wallet
+2025-12-12,Bandung,Marketplace A,Camilan Pedas,Seblak Kering,17000,5,85000,4,E-wallet
+2025-12-12,Depok,Marketplace A,Minuman,Bandrek Sachet,25000,4,100000,4,Transfer
+2025-12-13,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,2,34000,4,QRIS
+2025-12-13,Bogor,Marketplace B,Keripik,Keripik Singkong Balado,15000,3,45000,5,E-wallet
+2025-12-13,Bogor,Marketplace B,Keripik,Keripik Singkong Balado,15000,2,30000,5,COD
+2025-12-13,Bandung,Marketplace A,Keripik,Keripik Tempe,12000,3,36000,4,E-wallet
+2025-12-13,Depok,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,3,QRIS
+2025-12-14,Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,Tunai
+2025-12-14,Bogor,Offline,Keripik,Keripik Pisang Cokelat,18000,3,54000,5,QRIS
+2025-12-14,Bekasi,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,10,180000,5,QRIS
+2025-12-14,Bekasi,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,5,E-wallet
+2025-12-15,Bandung,Offline,Keripik,Keripik Tempe,12000,1,12000,5,Tunai
+2025-12-15,Bekasi,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,4,Transfer
+2025-12-15,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,3,Transfer
+2025-12-16,Bogor,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,4,Tunai
+2025-12-17,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,10,150000,,QRIS
+2025-12-17,Bandung,Offline,Camilan Pedas,Makaroni Pedas,13000,2,26000,5,Tunai
+2025-12-17,Tasikmalaya,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,E-wallet
+2025-12-17,Bandung,Marketplace B,Kue Kering,Nastar,65000,2,130000,5,E-wallet
+2025-12-17,Bekasi,Offline,Camilan Pedas,Makaroni Pedas,13000,4,52000,4,Tunai
+2025-12-17,Garut,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,3,QRIS
+2025-12-17,Cimahi,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,5,E-wallet
+2025-12-17,Garut,Offline,Kue Kering,Nastar,65000,2,130000,5,Transfer
+2025-12-18,Tasikmalaya,Marketplace A,Keripik,Keripik Singkong Balado,15000,4,60000,5,E-wallet
+2025-12-18,Tasikmalaya,Marketplace A,Minuman,Bandrek Sachet,25000,7,175000,4,Transfer
+2025-12-18,Garut,Offline,Keripik,Keripik Pisang Cokelat,18000,5,90000,5,Tunai
+2025-12-18,Tasikmalaya,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,4,Transfer
+2025-12-18,Bandung,Marketplace A,Camilan Pedas,Seblak Kering,17000,2,34000,4,E-wallet
+2025-12-18,Garut,Marketplace B,Keripik,Keripik Singkong Balado,15000,2,30000,5,E-wallet
+2025-12-18,Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,3,54000,4,COD
+2025-12-18,Cimahi,Marketplace B,Keripik,Keripik Singkong Balado,15000,1,15000,4,QRIS
+2025-12-18,Bogor,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,E-wallet
+2025-12-19,Garut,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,2,Transfer
+2025-12-19,Bekasi,Marketplace B,Camilan Pedas,Seblak Kering,17000,3,51000,4,E-wallet
+2025-12-19,Bogor,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,4,Transfer
+2025-12-19,Bandung,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,Tunai
+2025-12-19,Tasikmalaya,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,4,Tunai
+2025-12-20,Cimahi,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,4,Transfer
+2025-12-20,Bandung,Marketplace A,Kue Kering,Nastar,65000,2,130000,5,E-wallet
+2025-12-20,Cimahi,Marketplace A,Kue Kering,Nastar,65000,2,130000,4,Transfer
+2025-12-20,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,E-wallet
+2025-12-20,Cimahi,Offline,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,Tunai
+2025-12-20,Bekasi,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,3,QRIS
+2025-12-21,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,Tunai
+2025-12-21,Cimahi,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,5,Tunai
+2025-12-21,Bandung,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Transfer
+2025-12-21,Bogor,Marketplace A,Kue Kering,Nastar,65000,3,195000,5,E-wallet
+2025-12-21,Kota Bandung,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,2,36000,,QRIS
+2025-12-21,Bogor,Offline,Camilan Pedas,Makaroni Pedas,13000,5,65000,4,Tunai
+2025-12-21,Bandung,Marketplace B,Minuman,Bandrek Sachet,25000,4,100000,5,E-wallet
+2025-12-21,Cimahi,Offline,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,QRIS
+2025-12-21,Depok,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,3,E-wallet
+2025-12-22,Bogor,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,5,E-wallet
+2025-12-22,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,4,Tunai
+2025-12-22,Garut,Marketplace B,Keripik,Keripik Singkong Balado,15000,4,60000,4,E-wallet
+2025-12-23,Depok,Marketplace A,Minuman,Bandrek Sachet,25000,5,125000,3,E-wallet
+2025-12-23,Tasikmalaya,Offline,Keripik,Keripik Tempe,12000,8,96000,4,Tunai
+2025-12-23,Bekasi,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,2,36000,5,QRIS
+2025-12-23,Bandung,Marketplace B,Camilan Pedas,Seblak Kering,17000,2,34000,,E-wallet
+2025-12-23,Bandung,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,3,54000,4,QRIS
+2025-12-23,Depok,Offline,Keripik,Keripik Pisang Cokelat,18000,1200,21600000,4,QRIS
+2025-12-24,Bekasi,Marketplace A,Keripik,Keripik Tempe,12000,5,60000,5,Transfer
+2025-12-24,Garut,Offline,Camilan Pedas,Makaroni Pedas,13000,6,78000,4,Tunai
+2025-12-24,Garut,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,,Transfer
+2025-12-24,Depok,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,Tunai
+2025-12-24,Bandung,Marketplace B,Kue Kering,Nastar,65000,2,130000,4,E-wallet
+2025-12-24,Bekasi,Marketplace A,Camilan Pedas,Seblak Kering,17000,2,34000,5,QRIS
+2025-12-24,Depok,Marketplace B,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,2,COD
+2025-12-25,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-12-25,Depok,Offline,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,QRIS
+2025-12-25,Bandung,Offline,Kue Kering,Nastar,65000,3,195000,4,Tunai
+2025-12-25,Cimahi,Marketplace B,Kue Kering,Nastar,65000,1,65000,4,Transfer
+2025-12-26,Garut,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,E-wallet
+2025-12-26,Bekasi,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,E-wallet
+2025-12-26,Bandung,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,E-wallet
+2025-12-26,Garut,Marketplace A,Camilan Pedas,Seblak Kering,17000,1,17000,3,COD
+2025-12-26,Bandung,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,QRIS
+2025-12-26,Bandung,Marketplace B,Keripik,Keripik Tempe,12000,5,60000,3,COD
+2025-12-27,Bekasi,Marketplace B,Keripik,Keripik Pisang Cokelat,18000,1,18000,5,Transfer
+2025-12-27,Depok,Offline,Camilan Pedas,Seblak Kering,17000,2,34000,5,Tunai
+2025-12-27,Depok,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Transfer
+2025-12-27,Garut,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,3,Transfer
+2025-12-27,Bandung,Offline,Minuman,Bandrek Sachet,25000,2,50000,4,Tunai
+2025-12-27,Bogor,Marketplace B,Camilan Pedas,Makaroni Pedas,13000,1,13000,4,QRIS
+2025-12-27,Bandung,Marketplace B,Keripik,Keripik Tempe,12000,1,12000,5,Transfer
+2025-12-27,Bekasi,Marketplace B,Keripik,Keripik Singkong Balado,15000,3,45000,5,Transfer
+2025-12-28,Bandung,Marketplace B,Minuman,Bandrek Sachet,25000,8,200000,5,Transfer
+2025-12-28,Bekasi,Offline,Keripik,Keripik Tempe,12000,11,132000,5,QRIS
+2025-12-28,Bogor,Marketplace B,Keripik,Keripik Tempe,12000,1,12000,5,E-wallet
+2025-12-28,Bandung,Marketplace A,Keripik,Keripik Singkong Balado,15000,1,15000,5,Transfer
+2025-12-29,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,2,30000,3,QRIS
+2025-12-29,bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,QRIS
+2025-12-29,Bandung,Marketplace B,Kue Kering,Kastengel,70000,2,140000,4,Transfer
+2025-12-29,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,5,100000,3,Tunai
+2025-12-29,Cimahi,Marketplace B,Kue Kering,Nastar,65000,3,195000,5,E-wallet
+2025-12-29,Bandung,Offline,Camilan Pedas,Seblak Kering,17000,7,119000,,QRIS
+2025-12-29,Bogor,Offline,Keripik,Keripik Tempe,12000,1,12000,4,QRIS
+2025-12-30,Bekasi,Offline,Minuman,Bandrek Sachet,25000,2,50000,4,Tunai
+2025-12-30,Bandung,Offline,Keripik,Keripik Singkong Balado,15000,1,15000,4,QRIS
+2025-12-30,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,3,45000,4,E-wallet
+2025-12-30,Bandung,Marketplace A,Camilan Pedas,Basreng Pedas Level 5,20000,1,20000,3,COD
+2025-12-30,Cimahi,Marketplace A,Camilan Pedas,Makaroni Pedas,13000,2,26000,4,E-wallet
+2025-12-30,Bandung,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,3,60000,4,Tunai
+2025-12-31,Bandung,Marketplace B,Keripik,Keripik Singkong Balado,15000,6,90000,5,Transfer
+2025-12-31,Bandung,Marketplace A,Kue Kering,Kastengel,70000,2,140000,5,Transfer
+2025-12-31,Tasikmalaya,Offline,Camilan Pedas,Basreng Pedas Level 5,20000,2,40000,4,Tunai
+2025-12-31,Depok,Marketplace B,Camilan Pedas,Seblak Kering,17000,1,17000,4,E-wallet
+2025-12-31,Garut,Marketplace A,Keripik,Keripik Pisang Cokelat,18000,2,36000,,QRIS
